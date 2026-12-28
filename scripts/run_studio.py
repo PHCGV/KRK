@@ -64,7 +64,24 @@ def installation():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--playback-only", action="store_true", help="Usar o catálogo restaurado sem processar novas faixas")
     args = parser.parse_args()
+    if args.playback_only:
+        binary = LOCAL / "build/krk-service"
+        profile = LOCAL / "playback.json"
+        db = LOCAL / "data"
+        web = ROOT / "apps/web/dist"
+        for path in (binary, profile, db / "catalog.sqlite", web / "index.html"):
+            if not path.is_file():
+                raise SystemExit(f"Restaure o pacote do PC primeiro. Ausente {path}")
+        settings = json.loads(profile.read_text())
+        if settings.get("processing_enabled") is not False or Path(settings["lock_root"]).resolve() != db:
+            raise SystemExit("O perfil de reprodução deve manter a fila pausada.")
+        if args.check:
+            raise SystemExit(0)
+        os.chdir(ROOT)
+        os.execv(binary, [str(binary), "--web", str(web), "--config", str(profile),
+                          "--root", str(db), "--port", "8770"])
     try:
         binary, config = installation()
         if args.check:

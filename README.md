@@ -4,6 +4,10 @@ Aplicativo de karaokê para uso pessoal, inspirado nos fluxos do KARAOKE@DAM e d
 
 O PC será responsável pela reprodução, pelo microfone e pela administração da sessão. Celulares na mesma rede poderão pesquisar músicas e participar da fila. Músicas já preparadas deverão funcionar sem internet.
 
+## Recuperar a versão atual em outro PC
+
+Siga o [guia de recuperação da alpha 3.0 e dos catálogos de teste](docs/recuperar-pc.md). Em um clone novo no Fedora 45 x86-64 com GitHub CLI autenticada, execute `python3 -B scripts/restore_pc.py` e depois `python3 -B scripts/run_alpha.py`. O primeiro comando baixa e verifica o pacote privado de 28/12/2026.
+
 ## Prévia 2.15 para PC
 
 Abra a [prévia local](http://127.0.0.1:8771) e consulte o [roteiro e resultados da 2.15](docs/research/krk-2.15-ensaio.md). O catálogo de teste preserva a biblioteca principal e mantém a fila pausada.

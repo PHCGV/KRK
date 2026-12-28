@@ -1,0 +1,134 @@
+{
+  ".local/models/pitch/rmvpe.pt": [
+    "https://huggingface.co/lj1995/VoiceConversionWebUI/resolve/main/rmvpe.pt",
+    "6d62215f4306e3ca278246188607209f09af3dc77ed4232efdd069798c4ec193"
+  ],
+  ".local/models/pitch/rmvpe_rvc.py": [
+    "https://raw.githubusercontent.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/81eed5e8f68b6bed1789f682fe78cdd324495afc/infer/rmvpe.py",
+    "074171aec63e4b68f04d8691c62af50a1d99b9bc6dc56c4d6749fad4ba64853a"
+  ],
+  ".local/music/game.zip": [
+    "https://github.com/openvpi/GAME/releases/download/v1.0.3/GAME-1.0.3-small-onnx.zip",
+    "00ba0c64115b6b874d9ea4afd3e6cf822abda2a04e52569233b0a044fd40e4e8"
+  ],
+  ".local/music/mms/added_tokens.json": [
+    "https://huggingface.co/NextFire/mms-300m-ForcedAligner-karaoke-ja-Latn/resolve/2ab2b5f46539ee284703c281f286b01d2410ee12/added_tokens.json",
+    "ad6e3518e1ac75c1f277c3af874f8d73e62efe8bfb9ed78ff1745e6cffdd8318"
+  ],
+  ".local/music/mms/config.json": [
+    "https://huggingface.co/NextFire/mms-300m-ForcedAligner-karaoke-ja-Latn/resolve/2ab2b5f46539ee284703c281f286b01d2410ee12/config.json",
+    "665dbd5be3a170d0b53f86e702a4f65f755471a2d81c1e0cf35ba566a72bf382"
+  ],
+  ".local/music/mms/model.safetensors": [
+    "https://huggingface.co/NextFire/mms-300m-ForcedAligner-karaoke-ja-Latn/resolve/2ab2b5f46539ee284703c281f286b01d2410ee12/model.safetensors",
+    "4d1d6fbb543534ab32bcceac5f5a42052c7fde3d16a83cbbce858473d5735042"
+  ],
+  ".local/music/mms/processor_config.json": [
+    "https://huggingface.co/NextFire/mms-300m-ForcedAligner-karaoke-ja-Latn/resolve/2ab2b5f46539ee284703c281f286b01d2410ee12/processor_config.json",
+    "8bc3c8d6d97ea61524d5c15d8554b4baf072d2264c0bda1839bc7a822c200d66"
+  ],
+  ".local/music/mms/tokenizer_config.json": [
+    "https://huggingface.co/NextFire/mms-300m-ForcedAligner-karaoke-ja-Latn/resolve/2ab2b5f46539ee284703c281f286b01d2410ee12/tokenizer_config.json",
+    "b96525cd12d87182b9edd1613b47bc691f64184ad9d37c8a2f8b44a5fb3b8043"
+  ],
+  ".local/music/mms/vocab.json": [
+    "https://huggingface.co/NextFire/mms-300m-ForcedAligner-karaoke-ja-Latn/resolve/2ab2b5f46539ee284703c281f286b01d2410ee12/vocab.json",
+    "26dc928520b2bde28e1c9e7fd425aae6b4eb40cd992bcb0bcc16ca6fada46491"
+  ],
+  "experiments/stage-1/models/955717e8-8726e21a.th": [
+    "https://dl.fbaipublicfiles.com/demucs/hybrid_transformer/955717e8-8726e21a.th",
+    "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4"
+  ],
+  "experiments/stage-1/models/UVR_MDXNET_KARA_2.onnx": [
+    "https://github.com/TRvlvr/model_repo/releases/download/all_public_uvr_models/UVR_MDXNET_KARA_2.onnx",
+    "bf32e15105a09c0f7dddd2b67346146334d6f3ecb399ed7638eba2ab07cbf5f4"
+  ],
+  "experiments/stage-1/models/align-en/README.md": [
+    "https://huggingface.co/facebook/wav2vec2-base-960h/resolve/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/README.md",
+    "fc52a0adfa64e446800f9944c6cf9b90da3127aba548860ea5714516ec8c18c7"
+  ],
+  "experiments/stage-1/models/align-en/config.json": [
+    "https://huggingface.co/facebook/wav2vec2-base-960h/resolve/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/config.json",
+    "d3ec255c063d9f95057b553b19c20135b259875834a4fe9deb218a6be25b4cf3"
+  ],
+  "experiments/stage-1/models/align-en/feature_extractor_config.json": [
+    "https://huggingface.co/facebook/wav2vec2-base-960h/resolve/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/feature_extractor_config.json",
+    "d3de0c797bf9b65f90bc65c30cb7b303ebeda341f6fc80af33628c4b26b95632"
+  ],
+  "experiments/stage-1/models/align-en/model.safetensors": [
+    "https://huggingface.co/facebook/wav2vec2-base-960h/resolve/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/model.safetensors",
+    "8aa76ab2243c81747a1f832954586bc566090c83a0ac167df6f31f0fa917d74a"
+  ],
+  "experiments/stage-1/models/align-en/preprocessor_config.json": [
+    "https://huggingface.co/facebook/wav2vec2-base-960h/resolve/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/preprocessor_config.json",
+    "b225d617c025463b9e157e06afea8b90dc7078fc70b013c533328423e0486b4a"
+  ],
+  "experiments/stage-1/models/align-en/special_tokens_map.json": [
+    "https://huggingface.co/facebook/wav2vec2-base-960h/resolve/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/special_tokens_map.json",
+    "bb7068de1150661a10b55f9e4b12a0e77af8bf91f5e45e1b58afaf1d0e17f675"
+  ],
+  "experiments/stage-1/models/align-en/tokenizer_config.json": [
+    "https://huggingface.co/facebook/wav2vec2-base-960h/resolve/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/tokenizer_config.json",
+    "dc790594f5bc351a4311c6624f40acd95850d4aaf2a5cb3c656c9b610720b608"
+  ],
+  "experiments/stage-1/models/align-en/vocab.json": [
+    "https://huggingface.co/facebook/wav2vec2-base-960h/resolve/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/vocab.json",
+    "19727f8944fe6459fc3f240ae2c198395b740f6a029bd23e06656266b83bcf64"
+  ],
+  "experiments/stage-1/models/align-pt/README.md": [
+    "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-portuguese/resolve/634ac655299bcdc46c83bc01da9bab52d2987e4f/README.md",
+    "5c424dad4823466764c9dc9c2700f3eb399cf2cbcab3665045f43c1d0db282a8"
+  ],
+  "experiments/stage-1/models/align-pt/config.json": [
+    "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-portuguese/resolve/634ac655299bcdc46c83bc01da9bab52d2987e4f/config.json",
+    "ea1d581f043b854671b11d6b7db606e1ec5aafbfdd6b964c3f2f5975e335761c"
+  ],
+  "experiments/stage-1/models/align-pt/preprocessor_config.json": [
+    "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-portuguese/resolve/634ac655299bcdc46c83bc01da9bab52d2987e4f/preprocessor_config.json",
+    "ca5999a45e98bb76ea87a461ba28a23ad32a5bb9f733b8e0f6546ff38b6c612d"
+  ],
+  "experiments/stage-1/models/align-pt/pytorch_model.bin": [
+    "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-portuguese/resolve/634ac655299bcdc46c83bc01da9bab52d2987e4f/pytorch_model.bin",
+    "c244caf8395a0c333bdc877e7b62ce5efea12ad8cfec0851c0fe6efb844b834e"
+  ],
+  "experiments/stage-1/models/align-pt/special_tokens_map.json": [
+    "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-portuguese/resolve/634ac655299bcdc46c83bc01da9bab52d2987e4f/special_tokens_map.json",
+    "bb7068de1150661a10b55f9e4b12a0e77af8bf91f5e45e1b58afaf1d0e17f675"
+  ],
+  "experiments/stage-1/models/align-pt/vocab.json": [
+    "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-portuguese/resolve/634ac655299bcdc46c83bc01da9bab52d2987e4f/vocab.json",
+    "66b0813833e1536fb028f675e10ceda8254e6ee400d8cfd48359f39982190696"
+  ],
+  "experiments/stage-1/models/download_checks.json": [
+    "https://raw.githubusercontent.com/TRvlvr/application_data/3826b05b570dbd4fbedbc807758803b35348ba1b/filelists/download_checks.json",
+    "d3622e1fa19c161d3cf704927711b453d593a3f1eb0f2e0838c3136907935151"
+  ],
+  "experiments/stage-1/models/faster-whisper-small/README.md": [
+    "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/README.md",
+    "329373481008c7c38654aff8ecdcf0163c211557cc7ba8e2ef6f2f84b4f75ec8"
+  ],
+  "experiments/stage-1/models/faster-whisper-small/config.json": [
+    "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/config.json",
+    "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828"
+  ],
+  "experiments/stage-1/models/faster-whisper-small/model.bin": [
+    "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin",
+    "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671"
+  ],
+  "experiments/stage-1/models/faster-whisper-small/tokenizer.json": [
+    "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json",
+    "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab"
+  ],
+  "experiments/stage-1/models/faster-whisper-small/vocabulary.txt": [
+    "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt",
+    "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+  ],
+  "experiments/stage-1/models/mdx_model_data.json": [
+    "https://raw.githubusercontent.com/TRvlvr/application_data/3826b05b570dbd4fbedbc807758803b35348ba1b/mdx_model_data/model_data_new.json",
+    "1aca8f9bcc57233bc714029663a9ec2345d9c7721f91e5e08f46392a879c6a9a"
+  ],
+  "experiments/stage-1/models/vr_model_data.json": [
+    "https://raw.githubusercontent.com/TRvlvr/application_data/3826b05b570dbd4fbedbc807758803b35348ba1b/vr_model_data/model_data_new.json",
+    "6a2021b9aa355c10f845b68c73944d47bd9e1fdf37b8a584b14ce8f88b09bb2f"
+  ]
+}
