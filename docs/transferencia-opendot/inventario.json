@@ -1,0 +1,1662 @@
+{
+  "project_root": "/home/city/ドキュメント/Proprio/krk",
+  "prepared_on": "2026-12-05",
+  "transfer_mode": "local reference; original files preserved",
+  "git": "master without commits",
+  "skills": [
+    {
+      "entrypoint": ".agents/skills/ask-matt/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/ask-matt",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/claude-handoff/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/claude-handoff",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/code-review/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/code-review",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/codebase-design/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/codebase-design",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/diagnosing-bugs/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/diagnosing-bugs",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/domain-modeling/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/domain-modeling",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/git-guardrails-claude-code/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/git-guardrails-claude-code",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/grill-me/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/grill-me",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/grill-with-docs/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/grill-with-docs",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/grilling/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/grilling",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/handoff/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/handoff",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/implement/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/implement",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/implement-spec/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/implement-spec",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/improve-codebase-architecture/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/improve-codebase-architecture",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/loop-me/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/loop-me",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/migrate-to-shoehorn/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/migrate-to-shoehorn",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/prototype/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/prototype",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/research/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/research",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/resolving-merge-conflicts/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/resolving-merge-conflicts",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/retro/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/retro",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/scaffold-exercises/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/scaffold-exercises",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/setup-matt-pocock-skills/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/setup-matt-pocock-skills",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/setup-pre-commit/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/setup-pre-commit",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/setup-ts-deep-modules/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/setup-ts-deep-modules",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/tdd/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/tdd",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/teach/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/teach",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/to-questionnaire/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/to-questionnaire",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/to-spec/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/to-spec",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/to-tickets/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/to-tickets",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/triage/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/triage",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/wait-what/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/wait-what",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/wayfinder/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/wayfinder",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/wizard/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/wizard",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/writing-beats/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/writing-beats",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/writing-for-agents/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/writing-for-agents",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/writing-fragments/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/writing-fragments",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": ".agents/skills/writing-shape/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/.agents/skills/writing-shape",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    },
+    {
+      "entrypoint": "video-recipes/video-explicativo/SKILL.md",
+      "resource_root": "/home/city/ドキュメント/Proprio/krk/video-recipes/video-explicativo",
+      "installation_state": "referenced_from_original_project; entrypoint_verified; not_installed_in_OpenBot_profiles"
+    }
+  ],
+  "files": [
+    {
+      "path": ".agents/skills/ask-matt/PHASE-BOUNDARIES.md",
+      "bytes": 4304,
+      "sha256": "4e2a891beb182df8c2eb2a7dfbff20ba43ae008d29c77ac41b005181018f7ccd"
+    },
+    {
+      "path": ".agents/skills/ask-matt/SKILL.md",
+      "bytes": 11507,
+      "sha256": "d8934db5ccf28b8c6e43d44d88801936d3831ab5666280b26d6f0852a312dc63"
+    },
+    {
+      "path": ".agents/skills/ask-matt/agents/openai.yaml",
+      "bytes": 137,
+      "sha256": "bdffbc5a0a99ed1b6ef3253d251d755fd18162b9845972e380007f844b09b05c"
+    },
+    {
+      "path": ".agents/skills/claude-handoff/SKILL.md",
+      "bytes": 1319,
+      "sha256": "7f99b9c489c8d55374d261c31e2dcf7e75c2ee103dbb64e87b18971a05449f21"
+    },
+    {
+      "path": ".agents/skills/claude-handoff/agents/openai.yaml",
+      "bytes": 141,
+      "sha256": "2308a672978864633286fb9f0792b08657e501426b3f7883fc418d5d2eac5eb0"
+    },
+    {
+      "path": ".agents/skills/code-review/SKILL.md",
+      "bytes": 6676,
+      "sha256": "3abbdfe52540f9242e16589fae2cc423b3d98994c37683944462b29bab89495c"
+    },
+    {
+      "path": ".agents/skills/code-review/agents/openai.yaml",
+      "bytes": 100,
+      "sha256": "8229ca854e11dc8e6aef2131ee03f31fb1561cf905fab9ccc325180cf3331352"
+    },
+    {
+      "path": ".agents/skills/codebase-design/DEEPENING.md",
+      "bytes": 2590,
+      "sha256": "a67260cb384580b60430486edeb47a6e656ea5f8a42b7196b24461459031f00c"
+    },
+    {
+      "path": ".agents/skills/codebase-design/DESIGN-IT-TWICE.md",
+      "bytes": 2708,
+      "sha256": "4c3b083988c0b34449dfef3f4fcee963e3d7fc614c71beacfaa51023f1b24d78"
+    },
+    {
+      "path": ".agents/skills/codebase-design/SKILL.md",
+      "bytes": 6560,
+      "sha256": "362b0bec828219d9f4b08ca7c466164e67253bdd817359258e60d2e9c5692a8f"
+    },
+    {
+      "path": ".agents/skills/codebase-design/agents/openai.yaml",
+      "bytes": 102,
+      "sha256": "edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f"
+    },
+    {
+      "path": ".agents/skills/diagnosing-bugs/SKILL.md",
+      "bytes": 8667,
+      "sha256": "bca66b7141da7d225b7dfd1abf6f2bee657b8044d3897604055e760749c71724"
+    },
+    {
+      "path": ".agents/skills/diagnosing-bugs/agents/openai.yaml",
+      "bytes": 103,
+      "sha256": "3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b"
+    },
+    {
+      "path": ".agents/skills/diagnosing-bugs/scripts/hitl-loop.template.sh",
+      "bytes": 1316,
+      "sha256": "35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503"
+    },
+    {
+      "path": ".agents/skills/domain-modeling/ADR-FORMAT.md",
+      "bytes": 2780,
+      "sha256": "b7021c31a1c2485b07356a8110fd1fd1ae4facbab3e210983789f425f867d95b"
+    },
+    {
+      "path": ".agents/skills/domain-modeling/CONTEXT-FORMAT.md",
+      "bytes": 2350,
+      "sha256": "6097d3a11b96be24425091ed6e8a744c53644d3685455b2d828100f1853b9b89"
+    },
+    {
+      "path": ".agents/skills/domain-modeling/SKILL.md",
+      "bytes": 3405,
+      "sha256": "dd4c753a617bd7db97c34fd3e049581c4bc0c0590e8a8b1f97d3b9d6013131dc"
+    },
+    {
+      "path": ".agents/skills/domain-modeling/agents/openai.yaml",
+      "bytes": 101,
+      "sha256": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b"
+    },
+    {
+      "path": ".agents/skills/git-guardrails-claude-code/SKILL.md",
+      "bytes": 2408,
+      "sha256": "12d335b84bcf984b213b527014262233f27ffa1eb807db466832ff711b96f41f"
+    },
+    {
+      "path": ".agents/skills/git-guardrails-claude-code/agents/openai.yaml",
+      "bytes": 112,
+      "sha256": "d53cd783fc0ac208dec9a4c267989284384785aab6422dccdaed42f9e40243ec"
+    },
+    {
+      "path": ".agents/skills/git-guardrails-claude-code/scripts/block-dangerous-git.sh",
+      "bytes": 507,
+      "sha256": "234922b83c0a1737ee7300806c21ac0f389b07aaeb65c2d71ccedafbc5e1ea4b"
+    },
+    {
+      "path": ".agents/skills/grill-me/SKILL.md",
+      "bytes": 164,
+      "sha256": "19e660207b447acf6ee0d600471c02e549c7aca8fb3ab38fdc2c7056aa442fc8"
+    },
+    {
+      "path": ".agents/skills/grill-me/agents/openai.yaml",
+      "bytes": 137,
+      "sha256": "c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b"
+    },
+    {
+      "path": ".agents/skills/grill-with-docs/SKILL.md",
+      "bytes": 254,
+      "sha256": "abc0fa7948db18b5fb0e1cc1c522ac5ff47d874e2da1e5df60619d79be11f38b"
+    },
+    {
+      "path": ".agents/skills/grill-with-docs/agents/openai.yaml",
+      "bytes": 145,
+      "sha256": "94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9"
+    },
+    {
+      "path": ".agents/skills/grilling/SKILL.md",
+      "bytes": 2015,
+      "sha256": "d806733216b16e51adad834e724bfec5540a436d06395bfc75b843cda9f7404b"
+    },
+    {
+      "path": ".agents/skills/grilling/agents/openai.yaml",
+      "bytes": 113,
+      "sha256": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b"
+    },
+    {
+      "path": ".agents/skills/handoff/SKILL.md",
+      "bytes": 910,
+      "sha256": "96f8045f01f569daa3737150d918b7201ccd090905fb10cefedd326e4001f551"
+    },
+    {
+      "path": ".agents/skills/handoff/agents/openai.yaml",
+      "bytes": 141,
+      "sha256": "5c479fd562c691851690e8b18c8501045bef0943c10743d636b2fae26add1d28"
+    },
+    {
+      "path": ".agents/skills/implement/SKILL.md",
+      "bytes": 448,
+      "sha256": "30cd7bc1ebfb3891e85a1eed3b3b81aea0fa4ad4553a784de7f8e421b2d223e0"
+    },
+    {
+      "path": ".agents/skills/implement/agents/openai.yaml",
+      "bytes": 139,
+      "sha256": "8970a8596ade0c28ab427f41a4ea242d6bdf6186c59ebf55e1238dbecaab79dc"
+    },
+    {
+      "path": ".agents/skills/implement-spec/SKILL.md",
+      "bytes": 2078,
+      "sha256": "986c0becc03a5b72d1c8b04c8e7c0830b8b9baae109acba404d0f1a8831966a5"
+    },
+    {
+      "path": ".agents/skills/implement-spec/agents/openai.yaml",
+      "bytes": 143,
+      "sha256": "d457ae78ff282b8798380b0c2e393c9798bc2bf5ee7dfe9ca31607714c6cd7d3"
+    },
+    {
+      "path": ".agents/skills/improve-codebase-architecture/HTML-REPORT.md",
+      "bytes": 6764,
+      "sha256": "870acb4262373ae536af7d1f4a9b56d33e7e7faa632bd425c09edb4f897fb828"
+    },
+    {
+      "path": ".agents/skills/improve-codebase-architecture/SKILL.md",
+      "bytes": 6064,
+      "sha256": "ab67dc77f7fb0e82ac2ce45e3680c4f90bd68f638c86522996cdf03426084ac7"
+    },
+    {
+      "path": ".agents/skills/improve-codebase-architecture/agents/openai.yaml",
+      "bytes": 166,
+      "sha256": "c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1"
+    },
+    {
+      "path": ".agents/skills/loop-me/SKILL.md",
+      "bytes": 2554,
+      "sha256": "38ac316635d244abfdc1526edec49596f9284b36595f5a212fc5983894b6094a"
+    },
+    {
+      "path": ".agents/skills/loop-me/agents/openai.yaml",
+      "bytes": 140,
+      "sha256": "b66fa10079957051be6a812f45e55b67ac394b71d5ba88349962b4c9205802c3"
+    },
+    {
+      "path": ".agents/skills/migrate-to-shoehorn/SKILL.md",
+      "bytes": 2913,
+      "sha256": "200c11163ecd56d908ec431154e4b452cd6afeb3de91e5b54434f543f0822201"
+    },
+    {
+      "path": ".agents/skills/migrate-to-shoehorn/agents/openai.yaml",
+      "bytes": 110,
+      "sha256": "395c2db852e66a199f1cd07f7ed92d66cb6f0787460c5475926f1a5e778b699d"
+    },
+    {
+      "path": ".agents/skills/prototype/LOGIC.md",
+      "bytes": 6103,
+      "sha256": "8d7e31de7ce73b8e62f207e3f3ecbd90a7a54fdc728f8965f5f0739976f9959a"
+    },
+    {
+      "path": ".agents/skills/prototype/SKILL.md",
+      "bytes": 2957,
+      "sha256": "f74ae01f4fc454d3a4ef21271920f1706e626271e715dda0559e489f45c792c3"
+    },
+    {
+      "path": ".agents/skills/prototype/UI.md",
+      "bytes": 7025,
+      "sha256": "5ea83263ba72174c9055d58045f053d6577c0db6802c1e15bd1468dd16f78a0b"
+    },
+    {
+      "path": ".agents/skills/prototype/agents/openai.yaml",
+      "bytes": 100,
+      "sha256": "5af65e43ab41a350436697b81e27b7f848d36782043b73c322bb2c9fa9cc55dc"
+    },
+    {
+      "path": ".agents/skills/research/SKILL.md",
+      "bytes": 806,
+      "sha256": "524b404b1ca373a8b00f63a64667ec4b0a61c3c9cf4e8f246e639be859bb6979"
+    },
+    {
+      "path": ".agents/skills/research/agents/openai.yaml",
+      "bytes": 94,
+      "sha256": "9b4c470d63221c1f68f22df70b83e2f12401b317babe0d1b7b5f24a974474d0d"
+    },
+    {
+      "path": ".agents/skills/resolving-merge-conflicts/SKILL.md",
+      "bytes": 932,
+      "sha256": "d97e7320010bbe7d32313c574acd47cec830d64edd59c956bd0ce2cba84e6ad7"
+    },
+    {
+      "path": ".agents/skills/resolving-merge-conflicts/agents/openai.yaml",
+      "bytes": 113,
+      "sha256": "a1f4f96838f2ed6282eb28abbbf99029cb8fadce552baf53da90a025b8bffddf"
+    },
+    {
+      "path": ".agents/skills/retro/SKILL.md",
+      "bytes": 3432,
+      "sha256": "27213192896e3efa8f0a5dd316bfcfd072e7ae794658523cf1bfe0908b819f1c"
+    },
+    {
+      "path": ".agents/skills/retro/agents/openai.yaml",
+      "bytes": 146,
+      "sha256": "cb6fb9d7e6b4be5975f41f6def1dd00a1255bad5d9b02696b124c924a8b8745c"
+    },
+    {
+      "path": ".agents/skills/scaffold-exercises/SKILL.md",
+      "bytes": 3695,
+      "sha256": "de28db7a0954db55c11ba1e3cc0fd4c037bf0f5cb8313cb292e319bcce47f424"
+    },
+    {
+      "path": ".agents/skills/scaffold-exercises/agents/openai.yaml",
+      "bytes": 108,
+      "sha256": "525b33913340bea7947ad2de17f2a7c5fb94be543345fe80ae753b9a44ba601d"
+    },
+    {
+      "path": ".agents/skills/setup-matt-pocock-skills/SKILL.md",
+      "bytes": 6957,
+      "sha256": "86c0dee483fb69f7f5ecfcd010f6d7cbb30df2c47a9b059ac95f98380f383d86"
+    },
+    {
+      "path": ".agents/skills/setup-matt-pocock-skills/agents/openai.yaml",
+      "bytes": 152,
+      "sha256": "9527de0110541c45712319025155aeab8dc7d77c6ed6e5e83271bab1851ab939"
+    },
+    {
+      "path": ".agents/skills/setup-matt-pocock-skills/domain.md",
+      "bytes": 2084,
+      "sha256": "19f59c9e72afd05199a79f82500baae05f0c445528636282dcd4400da3facd54"
+    },
+    {
+      "path": ".agents/skills/setup-matt-pocock-skills/issue-tracker-github.md",
+      "bytes": 3776,
+      "sha256": "0809582ea8cf5f91fd72ae2b59aa62a07c1236ad194ef7dd40d9e2f01c3e753b"
+    },
+    {
+      "path": ".agents/skills/setup-matt-pocock-skills/issue-tracker-gitlab.md",
+      "bytes": 3855,
+      "sha256": "6fe462c8dbffdf90e66d2ee62f6fa74666d777d0933c244e2a22a295848cb3ab"
+    },
+    {
+      "path": ".agents/skills/setup-matt-pocock-skills/issue-tracker-local.md",
+      "bytes": 1840,
+      "sha256": "a604b658f0730eae3107671b09323ed8382bd546e82dc3bedc265bccbeb35021"
+    },
+    {
+      "path": ".agents/skills/setup-matt-pocock-skills/triage-labels.md",
+      "bytes": 1060,
+      "sha256": "493d08d7a8007d3604cdf64d45717045034a5037c9e9917bae1ad9340fad75b8"
+    },
+    {
+      "path": ".agents/skills/setup-pre-commit/SKILL.md",
+      "bytes": 2349,
+      "sha256": "e069e6a23069ebdba946d4dea11e5d663c10640c6b14b55c4585c81b1a256ac9"
+    },
+    {
+      "path": ".agents/skills/setup-pre-commit/agents/openai.yaml",
+      "bytes": 99,
+      "sha256": "acf41db398c5c43afe504008bb7d615a97b6498b0f1f6c5b2395254c0bfb57d1"
+    },
+    {
+      "path": ".agents/skills/setup-ts-deep-modules/SKILL.md",
+      "bytes": 7648,
+      "sha256": "3709fc7d62ea75cd7da1d6f21e33d58d758766fb8f5247a859687d7ed63c213e"
+    },
+    {
+      "path": ".agents/skills/setup-ts-deep-modules/agents/openai.yaml",
+      "bytes": 149,
+      "sha256": "159f680217d50747702620c05fd65734a152185b3219a8ca5ee4630878a354fa"
+    },
+    {
+      "path": ".agents/skills/setup-ts-deep-modules/dependency-cruiser.config.cjs",
+      "bytes": 3807,
+      "sha256": "d80c982bc496ff6fb65c91bfa5b3ffccd64396cd488f556779ce3f1bd770f376"
+    },
+    {
+      "path": ".agents/skills/tdd/SKILL.md",
+      "bytes": 3587,
+      "sha256": "193b791c489d1640ccfb58d7cbd60fc9e059ef44632b3c92f208784cfe45ab78"
+    },
+    {
+      "path": ".agents/skills/tdd/agents/openai.yaml",
+      "bytes": 87,
+      "sha256": "ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b"
+    },
+    {
+      "path": ".agents/skills/tdd/mocking.md",
+      "bytes": 1540,
+      "sha256": "73a10b6a26b56197c738a764c1e4205af98c74553f4a713795997f6bc35b917d"
+    },
+    {
+      "path": ".agents/skills/tdd/tests.md",
+      "bytes": 2291,
+      "sha256": "0b401f98bd3684d2fea6440d6946afcf8f5f68ac6a65599dd7a2b90dd9f02eb5"
+    },
+    {
+      "path": ".agents/skills/teach/GLOSSARY-FORMAT.md",
+      "bytes": 2157,
+      "sha256": "22f851b265a3bec5a333937cc7ff1250136c9b6512787ae2eb51a2a14e35c341"
+    },
+    {
+      "path": ".agents/skills/teach/LEARNING-RECORD-FORMAT.md",
+      "bytes": 2793,
+      "sha256": "d49c754ea416a075534d0ba1428a0beba1327ae527c2d1af0333908d08e25d05"
+    },
+    {
+      "path": ".agents/skills/teach/MISSION-FORMAT.md",
+      "bytes": 1571,
+      "sha256": "44ea82d5f57a626086bde99c70cd229cdef67998e8502c1cbcd50504f57f989a"
+    },
+    {
+      "path": ".agents/skills/teach/RESOURCES-FORMAT.md",
+      "bytes": 1956,
+      "sha256": "377e70f83d41fdc2623037410600194655a2f7df41000925c24cc437da074ab5"
+    },
+    {
+      "path": ".agents/skills/teach/SKILL.md",
+      "bytes": 9646,
+      "sha256": "3377485cbb1d62782122c1cc8cab4ceb37d5457c0543889784f3d7d9ca359e04"
+    },
+    {
+      "path": ".agents/skills/teach/agents/openai.yaml",
+      "bytes": 139,
+      "sha256": "5856f3ae8aec742f1499c640aecdd5f1d6af5fa210a7c6ec794de8263a6f733f"
+    },
+    {
+      "path": ".agents/skills/to-questionnaire/SKILL.md",
+      "bytes": 2958,
+      "sha256": "77825120815c21400f82e2794faf342d1d1a4ab1493be3fe061857885d26b768"
+    },
+    {
+      "path": ".agents/skills/to-questionnaire/agents/openai.yaml",
+      "bytes": 166,
+      "sha256": "9e8a06c38c8842eea8d4922cb9d1ead8e3ace647bab259b943c994a1b4742bc2"
+    },
+    {
+      "path": ".agents/skills/to-spec/SKILL.md",
+      "bytes": 3118,
+      "sha256": "c73a2250beac0479e384f5466e834bb54ce6e30b7f8705e9999ba840d9d59b36"
+    },
+    {
+      "path": ".agents/skills/to-spec/agents/openai.yaml",
+      "bytes": 135,
+      "sha256": "1c5b4d1e3d8e52287ef19cc2742fdbbfae1914ac75d33af3e4c8174f08cc55bb"
+    },
+    {
+      "path": ".agents/skills/to-tickets/SKILL.md",
+      "bytes": 5776,
+      "sha256": "8082bc6ef165027c5df3215763055f4a9668878bf27f25f582db78a14c3ed3c1"
+    },
+    {
+      "path": ".agents/skills/to-tickets/agents/openai.yaml",
+      "bytes": 146,
+      "sha256": "21bc6215fffcd7614e9f772bb1760e87cc5fc7dcc707e7d282bc9414267a6090"
+    },
+    {
+      "path": ".agents/skills/triage/AGENT-BRIEF.md",
+      "bytes": 8149,
+      "sha256": "9160800ad5483816f5bcd7f5aa62cfb6dbb16e6343d0754b9bb739815145fa15"
+    },
+    {
+      "path": ".agents/skills/triage/OUT-OF-SCOPE.md",
+      "bytes": 4772,
+      "sha256": "a48a2c63f0520eaa08cd68705030a77428e7ba6647834c7a644ad9cda396e4ae"
+    },
+    {
+      "path": ".agents/skills/triage/SKILL.md",
+      "bytes": 6669,
+      "sha256": "652c815971c2df925cee0f250ae2596f50fde19328305f3c55afd157a7f06fe6"
+    },
+    {
+      "path": ".agents/skills/triage/agents/openai.yaml",
+      "bytes": 135,
+      "sha256": "2e683717720cf456d165d0bb1a68bb600d0b6a8ccb61841c172e50d26f95351c"
+    },
+    {
+      "path": ".agents/skills/wait-what/SKILL.md",
+      "bytes": 401,
+      "sha256": "dcaa44ef972d5a3f9bda65a69442fb11e36eb41b7e9bb0dc8b63031ba0582fdb"
+    },
+    {
+      "path": ".agents/skills/wait-what/agents/openai.yaml",
+      "bytes": 158,
+      "sha256": "b41faadf741d51e4ea184148b2d1854d93f947aaf754c7844f70a00f04194999"
+    },
+    {
+      "path": ".agents/skills/wayfinder/SKILL.md",
+      "bytes": 12036,
+      "sha256": "3362fa360948f8526e88ebe8184f5402f9b5f4d9dced2ba0ed2721f64ae3de5a"
+    },
+    {
+      "path": ".agents/skills/wayfinder/agents/openai.yaml",
+      "bytes": 144,
+      "sha256": "88bc81a11a6d52ac67aeaa76b8b619e387020d47c5133a4dd4927fd15c4ad073"
+    },
+    {
+      "path": ".agents/skills/wizard/SKILL.md",
+      "bytes": 4123,
+      "sha256": "bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1"
+    },
+    {
+      "path": ".agents/skills/wizard/agents/openai.yaml",
+      "bytes": 96,
+      "sha256": "98f44d682d58e262f160dc59a8befc365e0aa65820dd0261864af26aa8e59d83"
+    },
+    {
+      "path": ".agents/skills/wizard/template.sh",
+      "bytes": 8567,
+      "sha256": "33cbe9dfb1d0e9185b60248a52aabed14bc64785a00cac695e302e739dd6c153"
+    },
+    {
+      "path": ".agents/skills/writing-beats/SKILL.md",
+      "bytes": 4922,
+      "sha256": "b23f7851987dab7828c83d42df98090ccebff586b64908ce6a5e772440214621"
+    },
+    {
+      "path": ".agents/skills/writing-beats/agents/openai.yaml",
+      "bytes": 142,
+      "sha256": "ddaef01da61d8e3c5f482c4403033c20cf5823f08a1dbf1d4c871670831d01e2"
+    },
+    {
+      "path": ".agents/skills/writing-for-agents/SKILL-MECHANICS.md",
+      "bytes": 2651,
+      "sha256": "86f112c08d785cc224c13dcda75c0724b74bd62622cc61d4b7ab3dbbaf37f6fc"
+    },
+    {
+      "path": ".agents/skills/writing-for-agents/SKILL.md",
+      "bytes": 10967,
+      "sha256": "1c0c4ebf2d221917591144f0ced4fe46dae13301cb3d6d93fc88ecf0dda6aed2"
+    },
+    {
+      "path": ".agents/skills/writing-for-agents/agents/openai.yaml",
+      "bytes": 102,
+      "sha256": "eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b"
+    },
+    {
+      "path": ".agents/skills/writing-fragments/SKILL.md",
+      "bytes": 3558,
+      "sha256": "298b0edd23df229183630de592ed8aa4289233560f2040691f6eb77caeaad4ea"
+    },
+    {
+      "path": ".agents/skills/writing-fragments/agents/openai.yaml",
+      "bytes": 140,
+      "sha256": "81167f25ee8ea1bb4b4958f12b6702ea972ad31b05e03ec91e39fa4bae0c2641"
+    },
+    {
+      "path": ".agents/skills/writing-shape/SKILL.md",
+      "bytes": 5922,
+      "sha256": "f5e6c57bdd85178ace4a260c92f46da6b64ddee18215b461d875739c68976f72"
+    },
+    {
+      "path": ".agents/skills/writing-shape/agents/openai.yaml",
+      "bytes": 144,
+      "sha256": "56de45430e23104ff178415f5ecf7821d51a9cfabd8814b1607ebf39da2ef5cd"
+    },
+    {
+      "path": ".scratch/stage-2/issues/01-local-catalog.md",
+      "bytes": 354,
+      "sha256": "de7e67e2fef901f808740a46113646f3008ca1960af6788062fa10c043ef5a24"
+    },
+    {
+      "path": ".scratch/stage-2/issues/02-preparation.md",
+      "bytes": 348,
+      "sha256": "adcef8ea113b94f7405f9b6a709cf7c41a28b5381824d41ab2a51cebe5cc5d5e"
+    },
+    {
+      "path": ".scratch/stage-2/issues/03-links.md",
+      "bytes": 328,
+      "sha256": "cb11b73edc813a6543823e10326c84478cfe2ca6bed1ca61e02c862da4f23f0a"
+    },
+    {
+      "path": ".scratch/stage-2/issues/04-interface.md",
+      "bytes": 322,
+      "sha256": "6af23d66e4392ea653002d185470d8c088ed90fd4d1aacbc8539e54ae3f70c16"
+    },
+    {
+      "path": ".scratch/stage-2/issues/05-musical-validation.md",
+      "bytes": 385,
+      "sha256": "82e7bc676b84ccdf46066145373dfa728cce095bb7bdb7052e209f9e4a562dc1"
+    },
+    {
+      "path": ".scratch/stage-2/spec.md",
+      "bytes": 1131,
+      "sha256": "8f362b4242bf3e2aeb91ca21fac8f8f08933aacff3a7d22ae7775603f09853b2"
+    },
+    {
+      "path": ".scratch/timeline-v2/issues/01-lyrics-references.md",
+      "bytes": 417,
+      "sha256": "81873a3a0f3c772b3d3ffdf34de6126e0ca646d7a1d670f5eeecad9f13fc6d90"
+    },
+    {
+      "path": ".scratch/timeline-v2/issues/02-observed-sync.md",
+      "bytes": 384,
+      "sha256": "920d4570dba5a7f0ff4b368f38ae974f0f5ba6ae6bf1d6e4e81379180eb76f54"
+    },
+    {
+      "path": ".scratch/timeline-v2/issues/03-lead-melody-events.md",
+      "bytes": 971,
+      "sha256": "26d1bf3fbf3b2fc5ea029a271841a5957fe40d566d4c4d7639f9830853e5368e"
+    },
+    {
+      "path": ".scratch/timeline-v2/issues/04-contract-ui-publication.md",
+      "bytes": 392,
+      "sha256": "db71523f0753168101cb0d781b09f2eb4b92d655cac9c38366e42f64e6d1c54a"
+    },
+    {
+      "path": ".scratch/timeline-v2/spec.md",
+      "bytes": 1046,
+      "sha256": "e8e94fa9d7efe19949b1469ab7d418bee72dac28bb003851a362a9021b6dc1d0"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 1013,
+      "sha256": "24552701ac5c215a3a1b945abda1ba9ae546293be2bf075bbd93b1020b7b0e3d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 32894,
+      "sha256": "a2b527ac6f666b23300207d7c0eb7314468e75c322b6f05365412562a598ec06"
+    },
+    {
+      "path": "Todo.md",
+      "bytes": 28745,
+      "sha256": "83036079722fbc582f226cab01c7e7bad4735241fa344fdf83c7c316d939f6c2"
+    },
+    {
+      "path": "apps/service/CMakeLists.txt",
+      "bytes": 1063,
+      "sha256": "420851a116fc57d370939b4a6930fb03b4b2b378ef62970eea60c833f2f0defd"
+    },
+    {
+      "path": "apps/service/src/catalog.cpp",
+      "bytes": 22710,
+      "sha256": "59ae6d4d19d80fb5ad211119eda42d957b82eb6abdec35cffb5c8185020978d4"
+    },
+    {
+      "path": "apps/service/src/catalog.hpp",
+      "bytes": 1869,
+      "sha256": "609a2e5d240281bcfb97526e39c226fa992ee9d1b8abf6fa0aa051b914892d65"
+    },
+    {
+      "path": "apps/service/src/main.cpp",
+      "bytes": 10721,
+      "sha256": "2761020e2aca09806d57aa4cadab05e28a97aa1e94514cdec81a768b1894209f"
+    },
+    {
+      "path": "apps/service/src/process.cpp",
+      "bytes": 4070,
+      "sha256": "6b544b197eab5b5851bfcc048d1f64f2e4fe4d6b1a8f9520d15f88ff33002029"
+    },
+    {
+      "path": "apps/service/src/process.hpp",
+      "bytes": 670,
+      "sha256": "6b6fe51c56a0d2b020e673d12cdeef1ba85599ecc313b76b9dfecfb6384137de"
+    },
+    {
+      "path": "apps/service/src/storage.cpp",
+      "bytes": 7770,
+      "sha256": "3a87f6a023f246737c9437e180db32eabd7727126b03179a13a08cc910b8a28e"
+    },
+    {
+      "path": "apps/service/src/storage.hpp",
+      "bytes": 1317,
+      "sha256": "27057ba515eb0aa42a4e0b28c7572a4c0078cbc14f775e99a8eee23855448ca5"
+    },
+    {
+      "path": "apps/service/tests/core_test.cpp",
+      "bytes": 1307,
+      "sha256": "26e88f0536f28f0f5155579a0fc0e7e3f5bed75e3011f3fd84ba36b1b72194fa"
+    },
+    {
+      "path": "apps/service/tests/test_api.py",
+      "bytes": 6430,
+      "sha256": "a3963a104b87be215204cdbbc9d332d1a43650fd0bdaab061402352a5bc62a01"
+    },
+    {
+      "path": "apps/service/tests/test_lifecycle.py",
+      "bytes": 9647,
+      "sha256": "6215baa87d6009f5739be30adbb449435ffd574260c066488eb9566d0436d85b"
+    },
+    {
+      "path": "apps/web/index.html",
+      "bytes": 311,
+      "sha256": "5f422f2d3cc2b7ea3564b18a5a7cab91787be808a3d0733b057fbac2be236e94"
+    },
+    {
+      "path": "apps/web/package-lock.json",
+      "bytes": 70363,
+      "sha256": "6f862f030c85961385dc1aee753c401e9ac82a29e00cc626e87bad247fe8e2e0"
+    },
+    {
+      "path": "apps/web/package.json",
+      "bytes": 525,
+      "sha256": "7eb91826ca050d2fea7d329627e8ec16f2781d6761be6092deecba202c23d902"
+    },
+    {
+      "path": "apps/web/src/App.tsx",
+      "bytes": 14235,
+      "sha256": "5aef24d9c73c468fc175d9ae7b786e8ab1f200686944ffaacfc0d0318fdf8a05"
+    },
+    {
+      "path": "apps/web/src/Preview.tsx",
+      "bytes": 7826,
+      "sha256": "6d73a1849cae8c11bc3f94e25c338d8b52271df2873ef5ceea222a66a34c249a"
+    },
+    {
+      "path": "apps/web/src/api.ts",
+      "bytes": 778,
+      "sha256": "3b6b340de85abd46866a0f574932ac0e754580a67107add5a85e186dda35ad10"
+    },
+    {
+      "path": "apps/web/src/domain.test.ts",
+      "bytes": 639,
+      "sha256": "d219bc9cd95283c4423e5b36cca9b38a1a2a08f6e34284559e697e087cc2e650"
+    },
+    {
+      "path": "apps/web/src/domain.ts",
+      "bytes": 4682,
+      "sha256": "b614b6365ff5c3b6cddbfe13f9a8a773c5e2699d99d4204baa627857989a1512"
+    },
+    {
+      "path": "apps/web/src/main.tsx",
+      "bytes": 135,
+      "sha256": "3d77c5a45443a484ac5fa59994e04d522251fdd3f9d378f64f732f94f05df015"
+    },
+    {
+      "path": "apps/web/src/preview-data.ts",
+      "bytes": 2489,
+      "sha256": "52ea3f9a809df7c0ae4fabe85fefe14873c2cc9c68d66417d12dfc52c77fb220"
+    },
+    {
+      "path": "apps/web/src/preview.test.ts",
+      "bytes": 3670,
+      "sha256": "6a679596e8a066620adfb28966439f20fec19f6444f33ad3607915842369c38f"
+    },
+    {
+      "path": "apps/web/src/style.css",
+      "bytes": 14607,
+      "sha256": "589686d559a38ff301c435b0340ecb6fa339ccd9412b3b4246ba8300ccd5ee28"
+    },
+    {
+      "path": "apps/web/src/tokens.css",
+      "bytes": 305,
+      "sha256": "5feb0f7c4ca563b828ba0b9ea4b7620cfcf2171df20db6df6879d7eaf00c60b9"
+    },
+    {
+      "path": "apps/web/src/useCatalog.ts",
+      "bytes": 2811,
+      "sha256": "57cca311534499cda07d6248ac994ef4e6ae1b4ecc985eb89e4cefd02233206c"
+    },
+    {
+      "path": "apps/web/tsconfig.json",
+      "bytes": 324,
+      "sha256": "ef1cb47b8b5ba9c84664b2e083669d7400e66b1c606d9fb51cc599cbd328db2a"
+    },
+    {
+      "path": "apps/web/vite.config.ts",
+      "bytes": 245,
+      "sha256": "324d0efe94a1092a9bfeb661a2a402fe01e68134014c90e27e1530ba1c28ae5f"
+    },
+    {
+      "path": "docs/adr/0001-ensaios-tecnicos-com-revisao-pendente.md",
+      "bytes": 1773,
+      "sha256": "9b7d3ccef7996206e38270c638f07ebad1c18e6e7e3b0174fd5e558e12b0b5f9"
+    },
+    {
+      "path": "docs/adr/0002-lyrics-provenance.md",
+      "bytes": 2135,
+      "sha256": "cdd7caa1f785177a35a46519eaab3a0e22675b4137c3c9ab8ece014b295477b8"
+    },
+    {
+      "path": "docs/adr/0003-timeline-v2.md",
+      "bytes": 1631,
+      "sha256": "c4a952ef8fdd47964420d37183f537f7e0ec93a304cc82e076ee755818db441d"
+    },
+    {
+      "path": "docs/agents/domain.md",
+      "bytes": 1189,
+      "sha256": "71bb618b7a751e7c2305f1b8891302eeefcbfa17ad14d977deaa9c9e17b18df3"
+    },
+    {
+      "path": "docs/agents/issue-tracker.md",
+      "bytes": 1810,
+      "sha256": "7dcda20a2eb4bdc89b95d1143423c0691309921cadae3132e6424f371030506e"
+    },
+    {
+      "path": "docs/agents/triage-labels.md",
+      "bytes": 810,
+      "sha256": "344de5d0085a2cf45369f598c1a66ba94dde8a00f13dbc6090566d5788df3c56"
+    },
+    {
+      "path": "docs/openapi.yaml",
+      "bytes": 16448,
+      "sha256": "dca271906fc9ccee2b38d8fb631b26d4e1507f23b6aaf1ab75ef202e243dca92"
+    },
+    {
+      "path": "docs/processamento-de-musicas.md",
+      "bytes": 71207,
+      "sha256": "676ff8b6b592fbf16b3fc402ea04315bd794619c18d99fe986aeea4b3aba80c9"
+    },
+    {
+      "path": "docs/research/MIRROR-NOTE-REFERENCE-SOURCES.md",
+      "bytes": 14529,
+      "sha256": "970f9009243e43ec66a1e848a70add99dc64eaf0f0f8451f57cf6f9a38643ac4"
+    },
+    {
+      "path": "docs/research/ado-mirror-lyrics.md",
+      "bytes": 4678,
+      "sha256": "e591be7bf635600ef8f6186f420a9987f2f50684d5bfd17ec8453e4fbc385db3"
+    },
+    {
+      "path": "docs/research/karaoke-video-reference-methods.md",
+      "bytes": 4239,
+      "sha256": "9c5f0c40880f6f668054388e5d8e090c37ed39d5ee06eb39915c326e71849e99"
+    },
+    {
+      "path": "docs/research/lead-backing-separation.md",
+      "bytes": 18106,
+      "sha256": "42566707a3baa728761b589bdf74fc2463a1fd5bd37c57370fb016dc4f5b66ca"
+    },
+    {
+      "path": "docs/research/liked-csv-music-licensing-expanded.md",
+      "bytes": 5128,
+      "sha256": "1d50fd5177dfcb33288906acd651f32c4322fb72ecb10da30b1aa47abe223038"
+    },
+    {
+      "path": "docs/research/liked-csv-music-licensing.md",
+      "bytes": 8111,
+      "sha256": "f2cb377e3fa4da84605f93aa18a8c551b4c08d08fb4e6367bb1db8e764b01499"
+    },
+    {
+      "path": "docs/research/linkedin-audio-hooks.md",
+      "bytes": 4548,
+      "sha256": "6533fa2206046e71496031323ebcbb9f0c250a185fc56cd4105370ef44c4732b"
+    },
+    {
+      "path": "docs/research/mir1k-separation-pitch-benchmark.md",
+      "bytes": 24452,
+      "sha256": "8d2d6f3e1d791ccbf328b003369c54f16c25698be52f3335669eb8bf2b71cd82"
+    },
+    {
+      "path": "docs/research/open-vocal-music-for-karaoke-video.md",
+      "bytes": 4881,
+      "sha256": "8dd854a94af59c096b77a3352003b3927f0948c34d7d19b76bf8393c62107905"
+    },
+    {
+      "path": "docs/research/processamento-musical-fontes.md",
+      "bytes": 34568,
+      "sha256": "b8459de9d6327173586438615b4d60835cb7d0308e040fd6f0debce143cff95d"
+    },
+    {
+      "path": "docs/roteiro-linkedin-karaoke-legendas-ja.srt",
+      "bytes": 1270,
+      "sha256": "15e1e2391d5cf481b45765986983e47e52994beeb52adfd30dd3427682f3db59"
+    },
+    {
+      "path": "docs/roteiro-linkedin-karaoke-revisado.md",
+      "bytes": 13609,
+      "sha256": "c009d0b5e49b2cc238f5697726944319dab1d8afecf5e78f368c32260224f750"
+    },
+    {
+      "path": "docs/transferencia-opendot/EQUIPE.md",
+      "bytes": 3939,
+      "sha256": "10f122144d540e7f42180542e279e7f32db897c33fa4fe82c854379679512d28"
+    },
+    {
+      "path": "docs/transferencia-opendot/LEIA-PRIMEIRO.md",
+      "bytes": 10762,
+      "sha256": "dc3b22d31525b72cb916cd748b83cd9833fd25e6bdb8ba4572bfa86677283f37"
+    },
+    {
+      "path": "docs/transferencia-opendot/historico-e-fontes.json",
+      "bytes": 1652,
+      "sha256": "aacb107e0f39caafc03fb36f6fc0570df77ebef1ee3f9b9facd017b8f537a5eb"
+    },
+    {
+      "path": "docs/voz-chatterbox-guia.md",
+      "bytes": 8836,
+      "sha256": "50247dcc8a82ae7ce1e51d6b44dc3c5ce930262f70e956f89feef1190a258780"
+    },
+    {
+      "path": "experiments/stage-1/CONTRACTS.md",
+      "bytes": 7454,
+      "sha256": "33c7ccb9ffe59086641f2d8eef884ae6d3f9e84b9ce9505eca305223297a65c5"
+    },
+    {
+      "path": "experiments/stage-1/IMPLEMENTATION.md",
+      "bytes": 2330,
+      "sha256": "58c3983df62e7d34c9c5efe20a7b817f9c4067fa9d18bf46f0691b8d1de37405"
+    },
+    {
+      "path": "experiments/stage-1/MIRROR-VOCAL-PITCH-EXPERIMENT.md",
+      "bytes": 24456,
+      "sha256": "88a29093a43baac156e8cf066f4b83fddb0951465b9c3c3aa220f46aef625348"
+    },
+    {
+      "path": "experiments/stage-1/README.md",
+      "bytes": 20692,
+      "sha256": "e9bcce91dd43f6305cec574cf3b67647e0ff28a06fabd61aadbf022c3acf1a34"
+    },
+    {
+      "path": "experiments/stage-1/VALIDATION.md",
+      "bytes": 15161,
+      "sha256": "6af2a9abdf6b24cdc771fa341c842db23dd5a7014c95b3d3ab3e5c1f2231f755"
+    },
+    {
+      "path": "experiments/stage-1/bootstrap.py",
+      "bytes": 2141,
+      "sha256": "106288d83868d22e6365bdbffdeff2a0c015aba33705349383f65e53e1b35de7"
+    },
+    {
+      "path": "experiments/stage-1/config.json",
+      "bytes": 1594,
+      "sha256": "79fed860fb040c22ccb0f0083c269e70b43e1d3ff79b947ae3e9a7b5e25d5b5b"
+    },
+    {
+      "path": "experiments/stage-1/krk_lab/__init__.py",
+      "bytes": 118,
+      "sha256": "9f4a0ab3ad8fa66bbc6263bc4054fcd369fe0c71c04a244fce68b0bd411174eb"
+    },
+    {
+      "path": "experiments/stage-1/krk_lab/cli.py",
+      "bytes": 11815,
+      "sha256": "af15486d0995f01b351bd161b82dd6a4d1c4d0d58628ef0e2e7023902ae8a0fe"
+    },
+    {
+      "path": "experiments/stage-1/krk_lab/corpus.py",
+      "bytes": 5301,
+      "sha256": "1c61f625f5195c568cd5ffe0368a19e1cb37c7c2b0727702bd951d1da6512ae6"
+    },
+    {
+      "path": "experiments/stage-1/krk_lab/evaluation.py",
+      "bytes": 17915,
+      "sha256": "1bf5ec4c3d6c5417d9e89e66c23d121bb1cd763233aad38f823dd564df67f6a9"
+    },
+    {
+      "path": "experiments/stage-1/krk_lab/media.py",
+      "bytes": 7604,
+      "sha256": "a247ab0c4a283d545ad221026c7df6c84823708c9e10dc4fbefc1ac16b5d2497"
+    },
+    {
+      "path": "experiments/stage-1/krk_lab/melody.py",
+      "bytes": 11899,
+      "sha256": "b4a67f38d30815abdcab8c7a9707ed630164e9d6821c5206a66beb6097f5c07b"
+    },
+    {
+      "path": "experiments/stage-1/krk_lab/model_setup.py",
+      "bytes": 4476,
+      "sha256": "d85095a2610d6f9a121cfadf71dc6ed0f800693bd59e5162f1aee56dd4851dbb"
+    },
+    {
+      "path": "experiments/stage-1/krk_lab/pipeline.py",
+      "bytes": 13615,
+      "sha256": "7b9cccf6badcc0d99b75254fe7fc7e99d8a33f251d185851ec48943db442628b"
+    },
+    {
+      "path": "experiments/stage-1/krk_lab/pitch.py",
+      "bytes": 2470,
+      "sha256": "e61ef119e5ec59c5407588fa52c5eb3260212f0c800814d83bb4f16a833c68ef"
+    },
+    {
+      "path": "experiments/stage-1/krk_lab/reporting.py",
+      "bytes": 8127,
+      "sha256": "2ae7618e11d8e3e8fbc1ea30c08dcd3ae0a3e96d922cdf5aaab24c09b2004cc4"
+    },
+    {
+      "path": "experiments/stage-1/krk_lab/runner.py",
+      "bytes": 9617,
+      "sha256": "5e423576500042b88c1190cbab8f6b415e7c42f4ccdb33ac21ec9af86451261e"
+    },
+    {
+      "path": "experiments/stage-1/krk_lab/storage.py",
+      "bytes": 1421,
+      "sha256": "546031ccc99d99cc64661d04a111220a982a6ed10a3334ff85e82133e157af3e"
+    },
+    {
+      "path": "experiments/stage-1/krk_lab/windows_worker.py",
+      "bytes": 2778,
+      "sha256": "e8939cb8e423748fa3ccc75840a5e5a28596197e435babf63daf05768ce859b8"
+    },
+    {
+      "path": "experiments/stage-1/krk_lab/worker.py",
+      "bytes": 26022,
+      "sha256": "140bbf236fb8474828d7d5dbdf3d29e2b6e6cc79762c4bb6c768ebae606b4995"
+    },
+    {
+      "path": "experiments/stage-1/lab.py",
+      "bytes": 109,
+      "sha256": "6b2ab155b498b333761eb908ee3df9bea78348e05d103eea024f7cf0dc14312b"
+    },
+    {
+      "path": "experiments/stage-1/preflight.py",
+      "bytes": 5008,
+      "sha256": "969c42bc71cbbe6a22673a736de77826cb370c302c9d0e18b591f06da4822f22"
+    },
+    {
+      "path": "experiments/stage-1/requirements/alignment.lock",
+      "bytes": 227370,
+      "sha256": "6420164d9f623a8dc4f7f06c397c3a92641da8a6569ebd12994e5dd006d29515"
+    },
+    {
+      "path": "experiments/stage-1/requirements/alignment.txt",
+      "bytes": 334,
+      "sha256": "f1f6ba9d2efc790d6addadeb9e8be1e8fb125b3668319f27daf12bc5b4a9f7f2"
+    },
+    {
+      "path": "experiments/stage-1/requirements/core.lock",
+      "bytes": 1125,
+      "sha256": "a28444da007db3bb629efc6d8ed0bbd644123c350923658944d91f483987163f"
+    },
+    {
+      "path": "experiments/stage-1/requirements/core.txt",
+      "bytes": 14,
+      "sha256": "b6c8d86768d07e1dae4fb734c2e93997445a318d43290b307bfc1c800a0b1e52"
+    },
+    {
+      "path": "experiments/stage-1/requirements/melody.lock",
+      "bytes": 79828,
+      "sha256": "ba1b76dcabd47b28d6d258afbba6d531686fa235132019d2d2381f9f96eaf2f7"
+    },
+    {
+      "path": "experiments/stage-1/requirements/melody.txt",
+      "bytes": 436,
+      "sha256": "375a6a792a34cacd2c079b07fd4dfc6c9b601ac05f8d6e93d5ed93efa7c4e35e"
+    },
+    {
+      "path": "experiments/stage-1/requirements/reading.lock",
+      "bytes": 2975,
+      "sha256": "23f48167d6758cfdbb194a35b112542ca32c00da637923996c1c10b6243a5d87"
+    },
+    {
+      "path": "experiments/stage-1/requirements/reading.txt",
+      "bytes": 57,
+      "sha256": "4b3413aa9ef4395406a3874033d539edbdeea638c222c43708955ca1b324954a"
+    },
+    {
+      "path": "experiments/stage-1/requirements/separation.lock",
+      "bytes": 108807,
+      "sha256": "8872076c4713eeb1c49770def9a1d1b42baf6139efd40d5756f698cb1fe3739e"
+    },
+    {
+      "path": "experiments/stage-1/requirements/separation.txt",
+      "bytes": 509,
+      "sha256": "ae124b97b7e418911b173acc2ca7fc3d18cc84e673ca722967e3a1028f2846ae"
+    },
+    {
+      "path": "experiments/stage-1/requirements/transcription.lock",
+      "bytes": 48579,
+      "sha256": "5ed2f96c52795068986dff2b9c0aa289a9d2e9c2aafe409295940e1acdfe309b"
+    },
+    {
+      "path": "experiments/stage-1/requirements/transcription.txt",
+      "bytes": 131,
+      "sha256": "2c5b6047850ef28c64f4fdbc9f6dc6b9b52b7156c871928850f0a16cbb10a780"
+    },
+    {
+      "path": "experiments/stage-1/reviews/mirror-instrumental.json",
+      "bytes": 2038,
+      "sha256": "1da67f8aa82b83861d96de0688b0322fba37c9f34719785fdafaceca822724f4"
+    },
+    {
+      "path": "experiments/stage-1/runs/initial-pipeline/report.md",
+      "bytes": 5284,
+      "sha256": "c24236a4530a44e5691f919652cb2570ea604f8ac27dc37edb5630dbfe8cbc0c"
+    },
+    {
+      "path": "experiments/stage-1/runs/mirror-melody-v1.md",
+      "bytes": 1681,
+      "sha256": "ba7d6bda71e75d8e92fcf3d7bd50f70fb57421f90b49506efba0b1c62c7b3b4b"
+    },
+    {
+      "path": "experiments/stage-1/runs/speech-smoke/92cac078/report.md",
+      "bytes": 3494,
+      "sha256": "dfe6a93ceb2d3ca23eb948ba14db80eb16cc4d6f7c362ae8035316a134d37157"
+    },
+    {
+      "path": "experiments/stage-1/runs/technical-calibration/report.md",
+      "bytes": 5536,
+      "sha256": "a16bb4d9ba6535b514949e11641f79f5682a8a2112d1651944aedbf6191717aa"
+    },
+    {
+      "path": "experiments/stage-1/service/CMakeLists.txt",
+      "bytes": 608,
+      "sha256": "0853966746639318cdaf0172f7a8a81caadbdd2bdf3340752f596493373061ba"
+    },
+    {
+      "path": "experiments/stage-1/service/check.py",
+      "bytes": 3785,
+      "sha256": "1abbace00b43b4b1048204e24ff8f326d14d77ca88dc15917762d8909ba016c2"
+    },
+    {
+      "path": "experiments/stage-1/service/main.cpp",
+      "bytes": 7132,
+      "sha256": "492389e460f9584700b0ba3da4f4278dcd65df250554999fb25b7002ffac96c3"
+    },
+    {
+      "path": "experiments/stage-1/setup_models.py",
+      "bytes": 7887,
+      "sha256": "ae3c0afe46c4aded897aad863c5a38d7d99f751e04c97d330a52347d5481ba2b"
+    },
+    {
+      "path": "experiments/stage-1/smoke_speech.py",
+      "bytes": 2669,
+      "sha256": "0c9e9a2fc6d536bfc376e62ecc60e728ff2038205640e775de887546063fe5d0"
+    },
+    {
+      "path": "experiments/stage-1/tests/test_evaluation.py",
+      "bytes": 10795,
+      "sha256": "1895f880afdaf64d097c3d98601cef61a3fba830d04a66b0c4d28122800fdac8"
+    },
+    {
+      "path": "experiments/stage-1/tests/test_media.py",
+      "bytes": 4563,
+      "sha256": "9a16717b2567c6bbefeb11064539a8025745db499c40d21f673da6035d99f80b"
+    },
+    {
+      "path": "experiments/stage-1/tests/test_melody_events.py",
+      "bytes": 5886,
+      "sha256": "330b4839e09bf6e9097b829a4ff01cb8059b61f773d7cad210a27b772868485e"
+    },
+    {
+      "path": "experiments/stage-1/tests/test_model_setup.py",
+      "bytes": 6358,
+      "sha256": "3ce2d1b9025e79b11e32a235d4f2c7d6b45b99f16ddaccca02e9c302984ed912"
+    },
+    {
+      "path": "experiments/stage-1/tests/test_pipeline.py",
+      "bytes": 5090,
+      "sha256": "4e45bab41cb9a0c139b92f105d9b9904b1b4c6a7aa7f53f0aab6d615d74fbd75"
+    },
+    {
+      "path": "experiments/stage-1/tests/test_pitch_contract.py",
+      "bytes": 9633,
+      "sha256": "faf61b0eb0ab14ee15c6d86e876eb22a088c92b4a9ca5757be8629e03b72691e"
+    },
+    {
+      "path": "experiments/stage-1/tests/test_preflight.py",
+      "bytes": 1744,
+      "sha256": "d46555a110fe5d800e3a8a42437330c0607520d7d989149628affd9fd93d5ff9"
+    },
+    {
+      "path": "experiments/stage-1/tests/test_provenance.py",
+      "bytes": 4060,
+      "sha256": "f6a7c871fbc89ef3c1f9935368629614e1827f091cb42eedd0a58d7e58159087"
+    },
+    {
+      "path": "experiments/stage-1/tests/test_reading_context.py",
+      "bytes": 3321,
+      "sha256": "2558d8309a6f3e104e0166ba340a7ce66657aa024f4effd2b449a9dc34e36e05"
+    },
+    {
+      "path": "experiments/stage-1/tests/test_runner.py",
+      "bytes": 3790,
+      "sha256": "823bf687a3172034bc074720b9c74352201db9aeb9785ef4c4dbbd19d253cdc2"
+    },
+    {
+      "path": "experiments/stage-1/tests/test_separation_options.py",
+      "bytes": 903,
+      "sha256": "07a6154b88b5aaf73ac0400a73fac3c5409a1b55ea5f2589135421e7d74f1f11"
+    },
+    {
+      "path": "experiments/stage-1/tests/test_technical_reporting.py",
+      "bytes": 5049,
+      "sha256": "045072da4d5d0587d05f0b01ba37ae86d29a1d9a9b13ca6d0b92ad0dbc6479a7"
+    },
+    {
+      "path": "experiments/stage-1/tests/test_transcription_policy.py",
+      "bytes": 2372,
+      "sha256": "8997dfed9d2cc5ec6dddf403d4cde85b2e44348acf8f7d271499704dec88852d"
+    },
+    {
+      "path": "experiments/stage-1/tests/test_worker.py",
+      "bytes": 1377,
+      "sha256": "174ec620574e4042444dbbc342ce4e16de14770866aab036736813d40ae83c81"
+    },
+    {
+      "path": "experiments/stage-1/web/index.html",
+      "bytes": 369,
+      "sha256": "9640705695a0c63c83007b0e4534de42916ba3d26685c3304e98d8014437c0de"
+    },
+    {
+      "path": "experiments/stage-1/web/package-lock.json",
+      "bytes": 70379,
+      "sha256": "7d29565843a4cc9a1c51b7aa6041f85bec8d4ee9fd44b4fed7f7614fc0c7b007"
+    },
+    {
+      "path": "experiments/stage-1/web/package.json",
+      "bytes": 533,
+      "sha256": "01478ddfb920acc4c9d8ecbe7f809d5d44fde8411e06f2d287c187ccecbabc43"
+    },
+    {
+      "path": "experiments/stage-1/web/src/App.tsx",
+      "bytes": 17169,
+      "sha256": "60811c17c9bc1bd9fb59b919f84392fbf953e5be440d98279b67fbc216b9b52b"
+    },
+    {
+      "path": "experiments/stage-1/web/src/audio.test.ts",
+      "bytes": 3752,
+      "sha256": "a61e050c1bfcf73aff4d5571f5250fbf14ee97b58cab264ff33eb9f8acade4a1"
+    },
+    {
+      "path": "experiments/stage-1/web/src/audio.ts",
+      "bytes": 7426,
+      "sha256": "b94f0857d86e449020de92d06c7d6505ad1ae737a811df0e7fddc5a4a0895233"
+    },
+    {
+      "path": "experiments/stage-1/web/src/calibration.js",
+      "bytes": 331,
+      "sha256": "44408f389712ffea3a40fb59532877e5de22463ceb151fafc7ca9654ed4b2481"
+    },
+    {
+      "path": "experiments/stage-1/web/src/main.tsx",
+      "bytes": 199,
+      "sha256": "c980fca1c2118173b86f1d6853adba18a65939680895d81ea913a5e78cd56524"
+    },
+    {
+      "path": "experiments/stage-1/web/src/pitch-contract.test.ts",
+      "bytes": 1088,
+      "sha256": "d40d1939cccd83099b7ce2a6962e5b3050dc7eb1d6e7278fd77f3a86cdabf8ac"
+    },
+    {
+      "path": "experiments/stage-1/web/src/pitch-worklet.js",
+      "bytes": 1878,
+      "sha256": "51aa0225b6959697fc529c17eb8e8ad408702be889cba0267cd922a970f361c4"
+    },
+    {
+      "path": "experiments/stage-1/web/src/scoring.ts",
+      "bytes": 6529,
+      "sha256": "883d2c80b8aab2a75b146fac5d73a7a9a22c89adcfe8ba6fcb3a8a62a3191161"
+    },
+    {
+      "path": "experiments/stage-1/web/src/style.css",
+      "bytes": 7063,
+      "sha256": "7883e557be78e50ab86be9cc2ddd7cf5f79c45c53579067ea170b29ab34f2e5e"
+    },
+    {
+      "path": "experiments/stage-1/web/src/yin.js",
+      "bytes": 1357,
+      "sha256": "5e4b943f828a4debbc44da4ef38f769d72fb6e7e6f507e2f5e20e672b8b75f8e"
+    },
+    {
+      "path": "experiments/stage-1/web/tsconfig.json",
+      "bytes": 400,
+      "sha256": "a8bbb7f1403a8d6bd506c61f1adafc378e31593c623cdb9b66cb3f9b6b5a65bb"
+    },
+    {
+      "path": "experiments/stage-1/web/vite.config.ts",
+      "bytes": 253,
+      "sha256": "a6e7271ba5f5d0a1e2487541f8aa55e735fcdaba213294b07ba52df5d32c9226"
+    },
+    {
+      "path": "plan-phase1.md",
+      "bytes": 12145,
+      "sha256": "b9194a66b2a016c02281409022b1b7c2c2b2307ac607e9ff7f88e546c619f29b"
+    },
+    {
+      "path": "scripts/compare_models.py",
+      "bytes": 5522,
+      "sha256": "3a7d9e2e95abf8817ad92e5d48cb73b3a7f63568067ab37a52855b509c28120c"
+    },
+    {
+      "path": "scripts/compare_pitch_sources.py",
+      "bytes": 18422,
+      "sha256": "6804ead82f4f197f91af78cb34dec62a045516209dcd3f63299f5204fff97801"
+    },
+    {
+      "path": "scripts/compare_separation.py",
+      "bytes": 30908,
+      "sha256": "5b39e2c510cc9f8611339b47e66ef5790ac27c4fcfd5c031f33589a6583b9971"
+    },
+    {
+      "path": "scripts/configure.py",
+      "bytes": 1667,
+      "sha256": "bacf28d43e9fa4250f7da5845ed6a0554cf9dc0224addec7b5b7214ee6daff7d"
+    },
+    {
+      "path": "scripts/evaluate_mir1k_bve_pipeline.py",
+      "bytes": 24241,
+      "sha256": "141ed9dbe4caca8ae636998fd2735d7b5035d4eb06f2f20588f5daf9af8bc4ca"
+    },
+    {
+      "path": "scripts/evaluate_mir1k_pitch.py",
+      "bytes": 22409,
+      "sha256": "e08ba5badaea317237797d0336264fd2f7ae905e9de9ed03711cbb44f0630d42"
+    },
+    {
+      "path": "scripts/evaluate_mir1k_separated_pitch.py",
+      "bytes": 20136,
+      "sha256": "7475553f32ba2d98c1e81235d80bead1bc7f58552270cb54f8b5cc638560f7f7"
+    },
+    {
+      "path": "scripts/evaluate_mir1k_separation.py",
+      "bytes": 16053,
+      "sha256": "7f49428cc21e097c3ed29fafeec17406519947dac33f46dc8a417db04c921dde"
+    },
+    {
+      "path": "scripts/evaluate_pitch_mir1k.py",
+      "bytes": 20105,
+      "sha256": "a3f959baacfb162a0d590883082c3d78cdc1649efb463330b012e038d72b9af1"
+    },
+    {
+      "path": "scripts/import_lyrics.py",
+      "bytes": 1311,
+      "sha256": "941ba2147dcb72785b7cc13cedf05beced9eae5c89a52f3595312966f513f4a6"
+    },
+    {
+      "path": "scripts/match_review_levels.py",
+      "bytes": 2670,
+      "sha256": "f1e2dface6eedbf932d9fc8e19b06f855b1e51d1946fc68cb52f4804283a01f1"
+    },
+    {
+      "path": "scripts/tests/test_comparison.py",
+      "bytes": 13163,
+      "sha256": "77ee1090eb2ba75d895843d8703276836ce30affc86b08802ed05c7f6fdd57cd"
+    },
+    {
+      "path": "scripts/tests/test_mir1k_bve_pipeline.py",
+      "bytes": 4706,
+      "sha256": "c48a0a6bd90609fb8b3e8ba984f371173cbcb43ed8a326f454cf321edfd84234"
+    },
+    {
+      "path": "scripts/tests/test_mir1k_pitch_evaluation.py",
+      "bytes": 3597,
+      "sha256": "09f6a02d1f4c232b7565c6710ee0c747ca5f43be6084595f7efcd9971c79dd31"
+    },
+    {
+      "path": "scripts/tests/test_mir1k_separated_pitch_evaluation.py",
+      "bytes": 3750,
+      "sha256": "11a0604e818d10cf61efa264dd199da52f445e8b05826a25fbefbe75c52c6856"
+    },
+    {
+      "path": "scripts/tests/test_mir1k_separation_evaluation.py",
+      "bytes": 1621,
+      "sha256": "c5fcd3f8f8dd30f9124d3ffdf03bd78a462e269b57d6cdcbb6543e9762f3bd41"
+    },
+    {
+      "path": "scripts/tests/test_pitch_comparison.py",
+      "bytes": 9036,
+      "sha256": "32e9cff267b5b926503ae3d457cc814252df21861e27855b277baf0b98895d69"
+    },
+    {
+      "path": "skills-lock.json",
+      "bytes": 9260,
+      "sha256": "96bf67b5a94a7d7750ea4b1d622595406bb5536d65863ad174449260c9be4cfd"
+    },
+    {
+      "path": "video-recipes/video-explicativo/SKILL.md",
+      "bytes": 1579,
+      "sha256": "505e18369dfd1fce459533ea4caa28f78fc1d97cb8e40d44e827cf0ee5c7ce65"
+    },
+    {
+      "path": "video-recipes/video-explicativo/references/environment.json",
+      "bytes": 4169,
+      "sha256": "75a8eba59f14c9cc537313b9b3a3776cad062b375145de9b5ad2e5faae25826a"
+    },
+    {
+      "path": "video-recipes/video-explicativo/references/original-outline.md",
+      "bytes": 10462,
+      "sha256": "68f5bc4c0a0f30b49c969618da21dc3fd95c1cbcc103b3ce020e25d96b75ff02"
+    },
+    {
+      "path": "video-recipes/video-explicativo/references/producao.md",
+      "bytes": 5717,
+      "sha256": "4c67d4cac0045777f1f7fc93220f093f4cf691a666be4085240c4fc2137ea4cc"
+    },
+    {
+      "path": "video-recipes/video-explicativo/references/provenance.json",
+      "bytes": 779,
+      "sha256": "d95d3f273127d565a42c72c91111c73b06f7e7fa8a82e4126645fcc1d4809acd"
+    },
+    {
+      "path": "video-recipes/video-explicativo/references/receita.md",
+      "bytes": 6984,
+      "sha256": "cb7f02337d055fb247ae005e7a122b61932fe7c9f3fbb438f06b62c740586c3d"
+    },
+    {
+      "path": "video-recipes/video-explicativo/references/validation.json",
+      "bytes": 755,
+      "sha256": "2fd5affc80cd314e7c8203f659d0cb659deebfe65d1c35f7e4871b27e6b75262"
+    },
+    {
+      "path": "video-recipes/video-explicativo/references/voice-session-notes.md",
+      "bytes": 8836,
+      "sha256": "50247dcc8a82ae7ce1e51d6b44dc3c5ce930262f70e956f89feef1190a258780"
+    },
+    {
+      "path": "video-recipes/video-explicativo/references/voz-b.md",
+      "bytes": 2556,
+      "sha256": "fca8415a7487e331fc8bea7eb7a98252671dfe4385e2e779e25c923e6268eda1"
+    },
+    {
+      "path": "video-recipes/video-explicativo/scripts/check_package.py",
+      "bytes": 1513,
+      "sha256": "a0aecf2c6b176f6d17b0ad03609cfe8229e1ee8f41eedd344114c84ac95301e7"
+    },
+    {
+      "path": "video-recipes/video-explicativo/scripts/export_captions.py",
+      "bytes": 1738,
+      "sha256": "87513a6b4690a95dc6e81d40566b7eecc588dd48341fafbab352b0a8a1ff92b0"
+    },
+    {
+      "path": "video-recipes/video-explicativo/scripts/generate_voice.py",
+      "bytes": 3402,
+      "sha256": "b6e1b557b255a988d9afe4881b97e72979ce6bb9a4ac75de3f4d641142b35f4d"
+    },
+    {
+      "path": "video-recipes/video-explicativo/scripts/init_video.py",
+      "bytes": 1891,
+      "sha256": "b5614b965d8ba45d44ea6edbbb95c09a3814bff9900f287d6eed6660157d1e4e"
+    },
+    {
+      "path": "video-recipes/video-explicativo/scripts/refresh_japanese_font.py",
+      "bytes": 1520,
+      "sha256": "4690e46e0c1ad0ed24d9aaff61f20de3c11fe1864c9419956bfe42d9309f5c7e"
+    },
+    {
+      "path": "workers/acquisition.py",
+      "bytes": 11910,
+      "sha256": "b3186aca70fddcdba1cd573e9f317919cc0ab468da6faeefcbf6a93cd7b62842"
+    },
+    {
+      "path": "workers/entry.py",
+      "bytes": 2572,
+      "sha256": "859d28e761d94733b9a3ee31feb973e998a98ac8fdcbeb60ab1f4bdcce63da44"
+    },
+    {
+      "path": "workers/lyrics.py",
+      "bytes": 6319,
+      "sha256": "4d128e8990441f1c6078d7757c8ad89d110564f3691f099888067b1ae6c174f8"
+    },
+    {
+      "path": "workers/preparation.py",
+      "bytes": 6334,
+      "sha256": "7c47be6a6287f2f8bd4994cdca8d2df678b58b5af016a5fabb242e0d0f5b45e7"
+    },
+    {
+      "path": "workers/reference_files.py",
+      "bytes": 26033,
+      "sha256": "fa67539d882397bd4abe8256c458a91a56e79f7712d244849ea7a3e026ca89aa"
+    },
+    {
+      "path": "workers/requirements-acquisition.lock",
+      "bytes": 193,
+      "sha256": "c01ef1783decab7ea5aa80153afa98d2150164d1d7803eb44f91ae1ca8823e2c"
+    },
+    {
+      "path": "workers/supervise.py",
+      "bytes": 2898,
+      "sha256": "43d706ad5efe8de30e3fd6ffa8182e0e863b0ccbf083a8fe9e03de950645388a"
+    },
+    {
+      "path": "workers/tests/lifecycle_fixtures.py",
+      "bytes": 2885,
+      "sha256": "6757094d539c3580602b706b81025529998c008f013daf00e60ae7bcb8df0fd9"
+    },
+    {
+      "path": "workers/tests/test_acquisition.py",
+      "bytes": 3039,
+      "sha256": "a02987fc248a3e0e3e4d31225de9c4f9412e3c042698e048530df1d9601729bc"
+    },
+    {
+      "path": "workers/tests/test_lyrics_provider.py",
+      "bytes": 1902,
+      "sha256": "7c81b01659c31515283837a638e356e91933f87a3bf6a4dac6844bb380e5d212"
+    },
+    {
+      "path": "workers/tests/test_lyrics_reference_policy.py",
+      "bytes": 977,
+      "sha256": "b867f960488c715303924320611db02f62d1def3d53270785dbed4ad913d02b0"
+    },
+    {
+      "path": "workers/tests/test_quality.py",
+      "bytes": 4491,
+      "sha256": "d7310fc414d3a4cd7626ab849a0cb38484350b19fe70be085cf7552e22aa4667"
+    },
+    {
+      "path": "workers/tests/test_reference_files.py",
+      "bytes": 15118,
+      "sha256": "30251f75b32ec1a8b8cebb409c3cb5dfa6528cd264c6e4be990a358c83f476ce"
+    },
+    {
+      "path": "workers/tests/test_supervision_lifecycle.py",
+      "bytes": 3051,
+      "sha256": "bc35c7b9a2707cbbc433c87ea15d147c6d15c2d23b674186eb59e300fd6a7cdc"
+    },
+    {
+      "path": "workers/tests/test_sync_timeline.py",
+      "bytes": 2499,
+      "sha256": "b70f1769d4f29246f5c695cb696d8ba9f1b7aca548fc1a94d0dbb11d891986c3"
+    },
+    {
+      "path": "workers/tests/test_timeline_v2.py",
+      "bytes": 8833,
+      "sha256": "672530cb4fa43c665b3586265d6b45d457c662d5c4f5063e28e6b5714dd9d636"
+    },
+    {
+      "path": "workers/tests/test_worker.py",
+      "bytes": 2239,
+      "sha256": "49ea4af6382596c4c3a2e729896bf21ccd0effa3b2042844116ac7243b420c11"
+    },
+    {
+      "path": "workers/timeline.py",
+      "bytes": 11785,
+      "sha256": "b94f439a2df86bcebb44211237084427b5d71c852be64957eba5009a12fa5b4e"
+    }
+  ],
+  "exclusions_from_export": [
+    "credentials and .env files",
+    "browser profiles and cookies",
+    "personal voice references",
+    "model weights and runtime environments",
+    "copyrighted media and lyrics",
+    "unrelated chats"
+  ],
+  "note": "Excluded files remain in original local project; they were not deleted or copied. No independent complete backup created.",
+  "coverage": "Project source code, documented evidence, decisions, tickets, skill entrypoints and supporting text resources. Original media, weights, environments and personal assets remain by reference locally.",
+  "verified_on": "2026-12-05",
+  "destination_state": "seven persistent OpenBot KRK profiles, first round completed; on demand"
+}

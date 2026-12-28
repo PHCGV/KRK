@@ -1,0 +1,4 @@
+{
+  "text": "Adendo concreto ao encaminhamento KRK já autorizado: LEIA-PRIMEIRO.md foi corrigido e agora inclui uma seção explícita de preferências permanentes do usuário. O AGENTS.md físico só tem as convenções locais; as regras de duas revisões internas, conclusão verificável, Status e Melhorias/vulnerabilidades vieram do usuário no chat e precisavam ser transportadas separadamente. Por favor encaminhe esse adendo ao dr eggbot v2 (agent-4e240dcc-1142-4ecb-89d4-880e19b813a6) para que todos os sete perfis leiam a seção nova e a preservem em sua memória/entrada de contexto. Não recriar agentes nem reiniciar tarefas. O inventário foi ampliado para 290 arquivos de código, contexto e recursos textuais; hashes serão atualizados ao fechamento. Continue a acompanhar o recibo final pelo fluxo interno, sem alterar Acclivitas.",
+  "clientMessageId": "krk-handoff-eggbot-v2-2026-12-05-preferencias"
+}
