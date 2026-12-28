@@ -1,0 +1,53 @@
+{
+  "schema": "krk.stage1/v1",
+  "version": "candidate-1",
+  "offline": true,
+  "threads": 2,
+  "chunk_seconds": 30,
+  "audio_source": "vocals",
+  "model_root": "models",
+  "models": {
+    "separation": "UVR_MDXNET_KARA_2.onnx",
+    "transcription": "faster-whisper-small",
+    "alignment": {"en": "align-en", "ja": "align-ja", "pt": "align-pt"}
+  },
+  "python": {},
+  "timeout_seconds": 7200,
+  "pitch": {
+    "detector": "ensemble",
+    "fmin": 65.4,
+    "fmax": 1396.9,
+    "sample_rate": 16000,
+    "hop_length": 160,
+    "crepe_model": "full",
+    "crepe_batch_size": 512,
+    "crepe_silence_db": -80,
+    "crepe_hysteresis_lower": 0.19,
+    "crepe_hysteresis_upper": 0.31,
+    "crepe_voiced_threshold": 0.31,
+    "melody_policy": {
+      "version": "experimental-melody-1",
+      "min_rms": 0.01,
+      "max_gap_seconds": 0.03,
+      "min_event_seconds": 0.08,
+      "max_pitch_jump_cents": 80.0,
+      "max_detector_disagreement_cents": 80.0,
+      "require_detector_agreement": true
+    }
+  },
+  "filters": {
+    "version": "uncalibrated-1",
+    "reviewed": false,
+    "reviewer": null,
+    "limits": {
+      "text_cer_against_asr": null,
+      "alignment_coverage": null,
+      "alignment_mean_score": null,
+      "melody_voiced_ratio": null,
+      "melody_mean_confidence": null,
+      "reading_unknown_ratio": null
+    }
+  },
+  "evaluation_filters": {"version": "uncalibrated-1", "reviewed": false, "reviewer": null, "limits": {}},
+  "scoring": {"version": "experimental-1", "pitch_weight": 0.7, "rhythm_weight": 0.3, "pitch_tolerance_cents": 100, "rhythm_tolerance_seconds": 0.4}
+}

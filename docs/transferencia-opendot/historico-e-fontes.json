@@ -1,0 +1,47 @@
+{
+  "prepared_on": "2026-12-05",
+  "timezone": "America/Bahia",
+  "scope": "Contexto relevante sintetizado; sem exportar conversas completas ou segredos. Não representa leitura integral de todo o histórico antigo.",
+  "sources": [
+    {
+      "kind": "current_user_request",
+      "title": "Transferir projeto para o Opendot",
+      "threadId": "01a24881-1633-7241-98ee-42ef3b4b56f8",
+      "review": "Pedido atual e AGENTS.md fornecidos pelo usuário."
+    },
+    {
+      "kind": "codex_chat",
+      "title": "Criar roteiros sobre o projeto de kа",
+      "threadId": "01a19cad-6d21-7163-b0d6-eab9da27810f",
+      "review": "Dez turnos recentes consultados; receita e última versão aprovada de vídeo/voz B. Histórico mais antigo não lido integralmente.",
+      "canonical": "video-recipes/video-explicativo/SKILL.md"
+    },
+    {
+      "kind": "project_files",
+      "paths": [
+        "README.md",
+        "Todo.md",
+        "plan-phase1.md",
+        ".scratch/stage-2/spec.md",
+        ".scratch/timeline-v2/spec.md",
+        ".scratch/timeline-v2/issues",
+        "docs/agents",
+        "docs/adr",
+        "experiments/stage-1/README.md",
+        "apps/web/package.json",
+        "apps/service/CMakeLists.txt"
+      ],
+      "review": "Leitura de requisitos, estado documentado, decisões, tickets e configuração. Testes históricos não repetidos nesta migração."
+    }
+  ],
+  "identified_not_reviewed_chats": [
+    {
+      "title": "Add mattpocock skills",
+      "threadId": "01a06a38-c0e4-7592-a339-3a8382b6e294"
+    },
+    {
+      "title": "Add ponytail plugin",
+      "threadId": "01a07139-1f93-7e31-8f03-351ccd075847"
+    }
+  ]
+}

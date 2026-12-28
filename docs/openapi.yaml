@@ -1,0 +1,723 @@
+openapi: 3.1.0
+info:
+  title: KRK local
+  version: 2.15.0
+servers:
+  - url: http://127.0.0.1:8766
+security:
+  - localAdmin: []
+paths:
+  /api/health:
+    get:
+      summary: Estado local e versão do serviço
+      responses:
+        '200':
+          description: Estado do serviço e da preparação
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [version, active_job, processing_enabled, paused, homologation]
+                properties:
+                  version: {type: string}
+                  active_job:
+                    type: string
+                    description: Identificador do trabalho ativo, ou string vazia quando o serviço não tem worker ativo.
+                  processing_enabled: {type: boolean}
+                  paused:
+                    type: boolean
+                    description: Sinal local de pausa presente. O worker pode ainda estar encerrando enquanto active_job estiver preenchido.
+                  homologation: {type: string}
+  /api/tracks/{id}/official-lyrics:
+    parameters:
+      - {name: id, in: path, required: true, schema: {type: string}}
+    get:
+      summary: Ler a letra oficial importada para esta gravação
+      description: Leitura local. A letra tem prioridade na prévia e no canto. Uma lista de marcações vazia representa texto sem tempos.
+      responses:
+        '200':
+          description: Letra disponível ou valor nulo quando a gravação ainda não tem uma letra oficial importada
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [lyrics]
+                properties:
+                  lyrics:
+                    oneOf:
+                      - {$ref: '#/components/schemas/OfficialLyrics'}
+                      - {type: 'null'}
+        '403': {description: Acesso local recusado}
+        '404': {description: Música inexistente}
+        '409': {description: Legenda local inválida ou incompatível com a gravação}
+  /api/profiles:
+    get:
+      summary: Listar perfis locais em ordem de criação, do mais recente ao mais antigo
+      responses:
+        '200':
+          description: Perfis locais disponíveis mesmo sem internet
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [profiles]
+                properties:
+                  profiles: {type: array, items: {$ref: '#/components/schemas/Profile'}}
+        '403': {description: Acesso local recusado}
+    post:
+      summary: Criar perfil local com identificador gerado pelo serviço
+      description: Preserva o nome informado. Perfis podem ter nomes iguais com identificadores distintos.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name]
+              properties:
+                name: {$ref: '#/components/schemas/ProfileName'}
+      responses:
+        '201':
+          description: Perfil persistido
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Profile'}
+        '403': {description: Operação administrativa local recusada}
+        '422': {description: Corpo ou nome inválido}
+  /api/profiles/{id}/results:
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema: {$ref: '#/components/schemas/ProfileId'}
+    get:
+      summary: Listar resultados experimentais do perfil em ordem de gravação, do mais recente ao mais antigo
+      responses:
+        '200':
+          description: Histórico local. Um perfil sem resultados recebe uma lista vazia.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [results]
+                properties:
+                  results: {type: array, items: {$ref: '#/components/schemas/SoloResult'}}
+        '403': {description: Acesso local recusado}
+        '404': {description: Perfil inexistente}
+        '422': {description: UUID inválido}
+  /api/solo-sessions/{id}:
+    parameters:
+      - {$ref: '#/components/parameters/SoloId'}
+    put:
+      summary: Solicitar sessão solo e fixar uma publicação aprovada
+      description: Um UUID é usado para toda a intenção de início. Repetir o UUID com a mesma faixa e o mesmo perfil (ou ambos sem perfil) devolve o estado existente sem renovar a sessão, inclusive se já terminou. O perfil informado é validado antes de reservar a sessão ou pausar a preparação.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [track_id]
+              properties:
+                track_id: {type: string, minLength: 1, maxLength: 300}
+                profile_id:
+                  $ref: '#/components/schemas/ProfileId'
+                  description: Perfil local existente a fixar na sessão. Omitir para cantar sem perfil.
+      responses:
+        '200': {$ref: '#/components/responses/SoloSession'}
+        '201': {$ref: '#/components/responses/SoloSession'}
+        '403': {description: Operação administrativa local recusada}
+        '404': {description: Faixa inexistente ou profile-not-found para perfil inexistente}
+        '409': {description: track-not-ready para publicação indisponível ou inválida, request-conflict ao reutilizar o UUID com outra faixa ou alterar o perfil entre informado e omitido ou entre IDs distintos, solo-busy para sessão ativa ou recuperação}
+        '422': {description: UUID ou corpo inválido, incluindo invalid-profile-id para perfil malformado}
+    get:
+      summary: Consultar sessão solo e publicação fixada sem renovar o prazo
+      responses:
+        '200': {$ref: '#/components/responses/SoloSession'}
+        '403': {description: Acesso local recusado}
+        '404': {description: Sessão inexistente}
+        '422': {description: UUID inválido}
+    delete:
+      summary: Encerrar a sessão solo ou cancelar enquanto o worker encerra
+      description: Parar a reprodução antes de enviar. Repetições devolvem o estado terminal. A pausa manual permanece independente. Esta operação nunca cria um resultado.
+      responses:
+        '200': {$ref: '#/components/responses/SoloSession'}
+        '403': {description: Operação administrativa local recusada}
+        '404': {description: Sessão inexistente}
+        '422': {description: UUID inválido}
+  /api/solo-sessions/{id}/result:
+    parameters:
+      - {$ref: '#/components/parameters/SoloId'}
+    put:
+      summary: Registrar medidas experimentais dos trechos e encerrar a sessão
+      description: Usar no fim natural informado pelo cliente, com uma sessão pronta, concessão vigente e perfil fixado. O serviço grava resultado e encerramento juntos. Uma repetição equivalente devolve o resultado anterior, inclusive após reinício. O pedido aceita apenas os agregados informados, sem áudio nem frames.
+      requestBody:
+        required: true
+        description: JSON UTF-8 de até 64 KiB em solo-v4, solo-v5, solo-v6 e solo-v7 e 8 KiB nas versões anteriores.
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [prediction_artifact_id, scoring_version]
+              oneOf:
+                - required: [metrics]
+                - required: [segments]
+              additionalProperties: false
+              properties:
+                prediction_artifact_id: {type: string, format: uuid, description: Conferência contra o artefato de predição fixado na sessão.}
+                scoring_version: {type: string, minLength: 1, description: "O mapa studio-3.0 usa solo-v7, studio-2.17 usa solo-v6, studio-2.16 usa solo-v5 e studio-2.15 usa solo-v4. Versões anteriores preservam o placar original."}
+                metrics: {$ref: '#/components/schemas/SoloResultMetrics'}
+                segments: {$ref: '#/components/schemas/SoloResultSegments'}
+      responses:
+        '200': {$ref: '#/components/responses/SoloResult'}
+        '201': {$ref: '#/components/responses/SoloResult'}
+        '403': {description: Operação administrativa local recusada}
+        '404': {description: Sessão inexistente}
+        '409': {description: result-conflict para uma repetição com outros valores ou ordem dos trechos, profile-required para sessão sem perfil, session-not-completable quando a sessão não pode concluir com resultado, reference-mismatch ou reference-unavailable para problema com a referência}
+        '413': {description: Corpo acima do limite da versão}
+        '415': {description: Tipo de conteúdo diferente de application/json}
+        '422': {description: UUID inválido, invalid-json, invalid-result ou unsupported-scoring-version}
+  /api/solo-sessions/{id}/renew:
+    parameters:
+      - {$ref: '#/components/parameters/SoloId'}
+    post:
+      summary: Renovar o prazo de uma sessão solo ativa
+      description: Por padrão, o prazo é de 30 segundos. A interface renova em primeiro plano e para a reprodução quando perder a renovação. Uma sessão terminal permanece encerrada.
+      responses:
+        '200': {$ref: '#/components/responses/SoloSession'}
+        '403': {description: Operação administrativa local recusada}
+        '404': {description: Sessão inexistente}
+        '410':
+          description: Sessão terminal. Consultar GET para obter o motivo.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [error]
+                properties:
+                  error:
+                    type: object
+                    required: [code, message]
+                    properties:
+                      code: {const: session-ended}
+                      message: {type: string}
+        '422': {description: UUID inválido}
+  /api/tracks:
+    get:
+      summary: Catálogo com pesquisa e filtros
+      parameters:
+        - {name: q, in: query, schema: {type: string}}
+        - {name: language, in: query, schema: {type: string, enum: [pt, en, ja]}}
+        - {name: state, in: query, schema: {$ref: '#/components/schemas/State'}}
+      responses:
+        '200':
+          description: Objeto com tracks e sequence dos eventos
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [tracks, sequence]
+                properties:
+                  tracks: {type: array, items: {$ref: '#/components/schemas/Track'}}
+                  sequence: {type: integer}
+  /api/tracks/{id}:
+    parameters:
+      - {$ref: '#/components/parameters/Id'}
+    get:
+      summary: Gravação, proveniências, trabalhos, tentativas e artefatos
+      responses:
+        '200':
+          description: Detalhes da faixa
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Track'}
+        '404': {description: Faixa não encontrada}
+  /api/imports/file:
+    post:
+      summary: Receber uma gravação local; iniciar inspeção assíncrona
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [file]
+              properties:
+                file: {type: string, format: binary}
+                title: {type: string, maxLength: 300}
+                artist: {type: string, maxLength: 300}
+                lyrics_provider: {type: string, enum: [auto, lrclib, lyrics.ovh, local], default: auto}
+                language: {type: string, enum: [pt, en, ja, auto]}
+      responses:
+        '202': {description: Importação persistida; retorna trabalho com id}
+        '413': {description: Limite de tamanho excedido}
+        '507': {description: Espaço insuficiente}
+  /api/imports/link:
+    post:
+      summary: Identificar um link ou pesquisar candidatos a partir de título/artista
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                url: {type: string, maxLength: 2048}
+                title: {type: string, maxLength: 300}
+                artist: {type: string, maxLength: 300}
+                language: {type: string, enum: [pt, en, ja, auto]}
+      responses:
+        '202': {description: Trabalho de identificação; não baixa áudio}
+  /api/jobs:
+    get:
+      summary: Trabalhos recentes e ativos, incluindo candidatos disponíveis
+      responses:
+        '200': {description: Objeto com jobs}
+  /api/jobs/{id}/confirm:
+    parameters:
+      - {$ref: '#/components/parameters/Id'}
+    post:
+      summary: Confirmar candidato YouTube e enfileirar aquisição
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [url]
+              properties:
+                url: {type: string}
+                lyrics_provider: {type: string, enum: [auto, lrclib, lyrics.ovh, local], default: auto}
+                video: {type: boolean, default: false}
+      responses:
+        '202': {description: Aquisição enfileirada}
+        '409': {description: Trabalho não aguarda confirmação}
+  /api/jobs/{id}/cancel:
+    parameters:
+      - {$ref: '#/components/parameters/Id'}
+    post:
+      summary: Cancelar trabalho e encerrar processos associados
+      responses:
+        '200': {description: Cancelamento solicitado ou já concluído}
+  /api/jobs/{id}/refine:
+    parameters:
+      - {$ref: '#/components/parameters/Id'}
+    post:
+      summary: Refinar busca preservando link originalmente solicitado
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                title: {type: string, maxLength: 300}
+                artist: {type: string, maxLength: 300}
+                youtube_url: {type: string, maxLength: 2048}
+      responses:
+        '202': {description: Identificação enfileirada; áudio ainda não adquirido}
+        '409': {description: Trabalho ativo precisa ser cancelado antes da alteração}
+  /api/jobs/{id}/retry:
+    parameters:
+      - {$ref: '#/components/parameters/Id'}
+    post:
+      summary: Repetir importação que falhou antes de criar uma faixa
+      responses:
+        '202': {description: Nova tentativa da importação enfileirada}
+        '409': {description: Use o reprocessamento da faixa se ela já existir}
+  /api/tracks/{id}/retry:
+    parameters:
+      - {$ref: '#/components/parameters/Id'}
+    post:
+      summary: Nova tentativa preservando publicação anterior e reutilizando artefatos íntegros
+      responses:
+        '202': {description: Nova tentativa enfileirada}
+        '409': {description: Já existe trabalho ativo para a faixa}
+  /api/tracks/{id}/references:
+    parameters:
+      - {name: id, in: path, required: true, schema: {type: string}}
+    get:
+      summary: Referências da gravação e associações removidas
+      responses:
+        '200': {description: Lista de referências vinculadas ao hash da gravação}
+    post:
+      summary: Importar referência opcional para a gravação confirmada
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [file, source, conditions, confirmed]
+              properties:
+                file: {type: string, format: binary, description: "LRC/ELRC, SRT, VTT, ASS/SSA, TTML, MIDI, TXT simples ou UltraStar até 2 MiB"}
+                source: {type: string, description: Origem informada pelo usuário}
+                confirmed: {type: string, enum: ['true']}
+                conditions: {type: string}
+                offset: {type: number, description: Segundos somados aos tempos da referência, padrão zero}
+                chart: {type: string, description: Presença indica TXT UltraStar v1}
+                ultrastar_voice: {type: integer, minimum: 1, maximum: 9}
+                midi_track: {type: integer, minimum: 0, description: Índice da pista MIDI principal}
+          application/json:
+            schema:
+              type: object
+              required: [kind, source]
+              properties:
+                kind: {const: comparison-video}
+                source: {type: string, format: uri}
+                conditions: {type: string}
+      responses:
+        '202': {description: Referência registrada. A interface chama retry para validar o arquivo e reconstruir as etapas afetadas.}
+        '422': {description: Entrada inválida ou referência incompatível}
+  /api/tracks/{id}/references/{referenceId}:
+    parameters:
+      - {name: id, in: path, required: true, schema: {type: string}}
+      - {name: referenceId, in: path, required: true, schema: {type: string}}
+    delete:
+      summary: Desassociar referência e invalidar cache dependente, sem apagar o histórico
+      responses:
+        '200': {description: Referência removida logicamente}
+        '409': {description: Há uma preparação ativa para esta gravação}
+  /api/artifacts/{id}:
+    parameters:
+      - {$ref: '#/components/parameters/Id'}
+    get:
+      summary: Artefato por ID, com suporte a Range para áudio/vídeo
+      responses:
+        '200': {description: Conteúdo completo}
+        '206': {description: Intervalo de bytes}
+        '404': {description: Artefato ausente ou inválido}
+  /api/events:
+    get:
+      summary: Recuperar eventos posteriores à sequência conhecida
+      parameters:
+        - {name: after, in: query, schema: {type: integer, minimum: 0}}
+      responses:
+        '200': {description: Objeto com events e sequence}
+  /api/events/ws:
+    get:
+      summary: Upgrade WebSocket; recebe avisos de sequência e consulta eventos/snapshot na reconexão
+      responses:
+        '101': {description: Conexão WebSocket}
+components:
+  securitySchemes:
+    localAdmin:
+      type: apiKey
+      in: header
+      name: X-KRK-Client
+      description: Requisições mutantes exigem valor web, conexão loopback e Origin permitido. Sem CORS para origens externas; não é autenticação multiusuário.
+  parameters:
+    Id: {name: id, in: path, required: true, schema: {type: string}}
+    SoloId:
+      name: id
+      in: path
+      required: true
+      schema: {type: string, format: uuid, pattern: '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$'}
+  responses:
+    SoloResult:
+      description: Resultado persistido do trecho final experimental
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/SoloResult'}
+    SoloSession:
+      description: Estado atual e artefatos fixados da sessão solo
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/SoloSession'}
+  schemas:
+    SoloResultMetrics:
+      type: object
+      required: [start_seconds, end_seconds, pitch, rhythm]
+      additionalProperties: false
+      description: Agregados de um trecho avaliado, em segundos a partir do início da gravação. O fim deve superar o início e caber na duração da referência. O trecho deve conter um evento melódico elegível.
+      properties:
+        start_seconds: {type: number, minimum: 0}
+        end_seconds: {type: number, exclusiveMinimum: 0}
+        pitch: {type: number, minimum: 0, maximum: 100}
+        rhythm: {type: [number, 'null'], minimum: 0, maximum: 100, description: Nulo quando o ritmo não pôde ser medido.}
+        techniques:
+          type: array
+          description: Obrigatório em solo-v4, solo-v5, solo-v6 e solo-v7. Uma entrada por oportunidade completa no trecho. Ao resumir repetições, contar apenas a primeira execução por identificador.
+          items:
+            type: array
+            minItems: 3
+            maxItems: 3
+            prefixItems:
+              - {type: integer, minimum: 0}
+              - {type: string, enum: [vibrato, scoop, fall, up, down, hold, accent, melisma]}
+              - {type: number, minimum: 0, maximum: 1}
+    SoloResultSegments:
+      type: array
+      minItems: 1
+      maxItems: 32
+      items: {$ref: '#/components/schemas/SoloResultMetrics'}
+      description: Trechos em ordem de execução. Intervalos iguais ou sobrepostos são preservados. Um trecho legado é equivalente a uma lista com apenas esse trecho.
+    SoloResult:
+      type: object
+      required: [session_id, profile_id, track_id, publication_id, prediction_artifact_id, reference_version, scoring_version, metrics, created_at]
+      properties:
+        session_id: {type: string, format: uuid}
+        profile_id: {$ref: '#/components/schemas/ProfileId'}
+        track_id: {type: string}
+        publication_id: {type: string}
+        prediction_artifact_id: {type: string, format: uuid}
+        reference_version: {type: string, pattern: '^[a-f0-9]{64}$', description: SHA-256 da predição fixada na sessão.}
+        scoring_version: {type: string}
+        practice: {type: boolean}
+        metrics:
+          $ref: '#/components/schemas/SoloResultMetrics'
+          description: Último trecho avaliado, mantido para compatibilidade.
+        segments:
+          $ref: '#/components/schemas/SoloResultSegments'
+          description: Omitido para registros legados ou enviados no formato de trecho único.
+        created_at: {type: integer, description: Horário de gravação no serviço em milissegundos desde a época Unix.}
+    ProfileId:
+      type: string
+      format: uuid
+      pattern: '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$'
+    ProfileName:
+      type: string
+      minLength: 1
+      maxLength: 300
+      description: Nome em UTF-8 com até 300 bytes, sem controles ou quebras de linha. Precisa conter pelo menos um caractere além de espaços em branco.
+    Profile:
+      type: object
+      required: [id, name]
+      properties:
+        id: {$ref: '#/components/schemas/ProfileId'}
+        name: {$ref: '#/components/schemas/ProfileName'}
+    SoloSession:
+      type: object
+      required: [id, track_id, publication_id, config_version, artifacts, state]
+      properties:
+        id: {type: string, format: uuid}
+        track_id: {type: string}
+        profile_id:
+          $ref: '#/components/schemas/ProfileId'
+          description: ID do perfil fixado na admissão, preservado em estados ativos e terminais. Omitido nas sessões abertas sem perfil, inclusive registros legados.
+        publication_id: {type: string}
+        config_version: {type: string}
+        reference_version:
+          type: string
+          pattern: '^[a-f0-9]{64}$'
+          description: SHA-256 da predição fixado na admissão. Sessões legadas podem omitir este campo.
+        artifacts:
+          type: object
+          description: IDs fixados em todos os estados. Buscar por /api/artifacts/{id} e tocar somente em ready.
+          required: [instrumental, prediction]
+          properties:
+            instrumental: {type: string}
+            prediction: {type: string}
+            video:
+              type: string
+              description: ID opcional do vídeo importado. É fixado ao iniciar a sessão se o artefato pertence à faixa e passa pelas verificações de integridade. É omitido se ausente ou inválido, sem impedir o canto. Consultas e renovações preservam o ID da sessão.
+        state:
+          type: string
+          enum: [draining, ready, ended, aborted]
+          description: ready exige o encerramento do worker e a aquisição da trava de preparação pela sessão.
+        reason:
+          type: string
+          description: Presente enquanto se aguarda o worker ou a trava e nos estados terminais. Ausente em ready.
+          enum: [worker-exiting, worker-lock-busy, completed, media-ended, cancelled, client-timeout, drain-timeout, service-restarted]
+        lease_remaining_ms:
+          type: integer
+          minimum: 0
+          description: Prazo restante calculado pelo serviço. Presente só em draining ou ready. GET e PUT repetido não renovam.
+      allOf:
+        - if: {properties: {state: {enum: [draining, ready]}}}
+          then: {required: [lease_remaining_ms]}
+          else: {not: {required: [lease_remaining_ms]}}
+        - if: {properties: {state: {const: ready}}}
+          then: {not: {required: [reason]}}
+          else: {required: [reason]}
+    State:
+      type: string
+      enum: [importing, awaiting-confirmation, queued, processing, ready, blocked, failed, cancelled]
+    JobState:
+      description: completed encerra uma importação duplicada; não indica aprovação musical da faixa.
+      type: string
+      enum: [importing, awaiting-confirmation, queued, processing, ready, blocked, failed, cancelled, completed]
+    WorkerJob:
+      type: object
+      required: [schema, job_id, attempt_id, stage, config, output]
+      properties:
+        schema: {const: krk.worker/v1}
+        job_id: {type: string}
+        attempt_id: {type: string}
+        stage: {type: string}
+        config: {type: object}
+        output: {type: string}
+    Event:
+      type: object
+      required: [sequence, kind, payload]
+      properties:
+        sequence: {type: integer}
+        kind: {type: string}
+        payload: {type: object}
+    QualityDimension:
+      type: object
+      required: [status, reasons]
+      properties:
+        status: {type: string, enum: [passed, failed, unverified, not-applicable]}
+        reasons: {type: array, items: {type: string}}
+    Quality:
+      type: object
+      required: [schema]
+      properties:
+        schema: {const: krk.quality/v1}
+        text: {$ref: '#/components/schemas/QualityDimension'}
+        alignment: {$ref: '#/components/schemas/QualityDimension'}
+        reading: {$ref: '#/components/schemas/QualityDimension'}
+        melody: {$ref: '#/components/schemas/QualityDimension'}
+    LyricsProvenance:
+      description: Proveniência do texto usado experimentalmente; authorized=false não concede licença.
+      type: object
+      properties:
+        status: {type: string, enum: [available, matched-candidate, candidate-mismatch, incompatible, not-found, unavailable]}
+        provider: {type: string}
+        authorization_status: {type: string}
+        matching_error: {type: [number, 'null']}
+        manifest:
+          type: object
+          properties:
+            schema: {const: krk.stage1/v1}
+            kind: {const: lyrics}
+            source: {type: string, format: uri}
+            provider: {type: string}
+            authorized: {type: boolean}
+            conditions: {type: string}
+            source_sha256: {type: string, pattern: '^[a-f0-9]{64}$'}
+            text_file: {type: string}
+    Prediction:
+      type: object
+      required: [schema, kind, track_id, duration, time_base, words, lyrics_lines, melody, melody_events, reading, quality]
+      properties:
+        practice: {type: boolean, description: Pontuação provisória limitada aos eventos elegíveis}
+        chart_diagnostics: {type: object, description: Fonte da melodia e lacunas de pelo menos 250 ms em segundos}
+        schema: {const: krk.prediction/v2}
+        kind: {const: prediction}
+        track_id: {type: string}
+        duration: {type: number, exclusiveMinimum: 0}
+        time_base: {const: recording-start-seconds}
+        lyrics_text: {type: string, description: Texto de referência local; pode ser experimental e não autorizado.}
+        lyrics_provenance: {$ref: '#/components/schemas/LyricsProvenance'}
+        alignment: {$ref: '#/components/schemas/TimelineManifest'}
+        words: {type: array, description: Compatibilidade; contém somente unidades observadas, items: {type: object}}
+        lyrics_lines: {type: array, items: {$ref: '#/components/schemas/LyricLine'}}
+        melody: {type: array, description: Frames diagnósticos krk.pitch-frame/v2, items: {type: object}}
+        melody_events: {type: array, items: {$ref: '#/components/schemas/MelodyEvent'}}
+        reading: {type: array, items: {type: object}}
+        quality: {$ref: '#/components/schemas/Quality'}
+    OfficialLyrics:
+      type: object
+      required: [schema, source, source_sha256, asset_sha256, duration, text, cues]
+      properties:
+        schema: {const: krk.official-lyrics/v1}
+        source: {type: string, format: uri}
+        source_sha256: {type: string, pattern: '^[a-f0-9]{64}$'}
+        asset_sha256: {type: string, pattern: '^[a-f0-9]{64}$'}
+        duration: {type: number, exclusiveMinimum: 0}
+        text: {type: string}
+        cues:
+          type: array
+          items:
+            type: object
+            required: [text, start, end, end_inferred]
+            properties:
+              text: {type: string}
+              start: {type: number, minimum: 0}
+              end: {type: number, exclusiveMinimum: 0}
+              end_inferred: {type: boolean, description: Indica que o arquivo indicava apenas o início da linha.}
+    TimelineManifest:
+      type: object
+      required: [schema, source, algorithm_version, synthetic_timing]
+      properties:
+        schema: {const: krk.timeline/v2}
+        source: {type: string, enum: [observed-asr, observed-asr-and-ctc, timed-reference, automatic-transcription, forced-ctc]}
+        reference_text_sha256: {type: string, pattern: '^[a-f0-9]{64}$'}
+        algorithm_version: {type: string}
+        lyric_align_version: {type: string}
+        acoustic_failures: {type: object, additionalProperties: {type: string}, description: Diagnóstico por idioma quando o alinhamento acústico adicional não pôde executar.}
+        synthetic_timing: {const: false}
+    LyricToken:
+      type: object
+      required: [surface, start, end, timing_status]
+      properties:
+        surface: {type: string}
+        reading: {type: [string, 'null']}
+        start: {type: [number, 'null']}
+        end: {type: [number, 'null']}
+        timing_status: {type: string, enum: [observed, unmatched, ambiguous, not-timed]}
+        unknown: {type: boolean}
+        reading_source: {type: [string, 'null']}
+    LyricLine:
+      type: object
+      required: [id, ordinal, surface, start, end, status, tokens]
+      properties:
+        id: {type: string}
+        ordinal: {type: integer, minimum: 0}
+        surface: {type: string}
+        start: {type: [number, 'null']}
+        end: {type: [number, 'null']}
+        status: {type: string, enum: [aligned, unmatched, ambiguous]}
+        tokens: {type: array, items: {$ref: '#/components/schemas/LyricToken'}}
+        method: {type: [string, 'null']}
+        confidence: {type: [number, 'null']}
+        reason: {type: [string, 'null']}
+        evidence_ids: {type: array, items: {type: string}}
+    MelodyEvent:
+      type: object
+      required: [schema, id, start, end, pitch_hz_median, pitch_midi_float, curve, voiced_ratio, confidence, source, lead_status, eligibility]
+      properties:
+        schema: {const: krk.melody/v1}
+        id: {type: string}
+        start: {type: number, minimum: 0}
+        end: {type: number, exclusiveMinimum: 0}
+        pitch_hz_median: {type: number, exclusiveMinimum: 0}
+        pitch_midi_float: {type: number}
+        curve:
+          type: array
+          items:
+            type: object
+            required: [t, f0_hz]
+            properties: {t: {type: number}, f0_hz: {type: number, exclusiveMinimum: 0}}
+        voiced_ratio: {type: number, minimum: 0, maximum: 1}
+        confidence:
+          type: object
+          properties: {pyin: {type: [number, 'null']}, torchcrepe: {type: [number, 'null']}}
+        source: {const: lead-vocal-candidate}
+        lead_status: {type: string, enum: [probable, ambiguous, excluded]}
+        eligibility: {type: string, enum: [eligible, preview-only, excluded]}
+        reason: {type: string}
+    Publication:
+      type: object
+      required: [id, decision, reasons, artifacts, metrics, quality, config_version, created_at]
+      properties:
+        id: {type: string}
+        practice: {type: boolean, description: Permite ensaio em publicação inconclusiva da faixa bloqueada}
+        decision: {type: string, enum: [approved, rejected, inconclusive]}
+        reasons: {type: array, items: {type: string}}
+        artifacts: {type: object, additionalProperties: {type: string}}
+        metrics: {type: object, additionalProperties: {type: number}}
+        quality: {$ref: '#/components/schemas/Quality'}
+        config_version: {type: string}
+        created_at: {type: integer}
+    Track:
+      type: object
+      required: [id, title, artist, language, duration, state, original_artifact_id, sources, sha256]
+      properties:
+        id: {type: string}
+        title: {type: string}
+        artist: {type: string}
+        language: {type: string, enum: [pt, en, ja, auto]}
+        duration: {type: number, exclusiveMinimum: 0}
+        state: {$ref: '#/components/schemas/State'}
+        original_artifact_id: {type: string}
+        video_artifact_id: {type: string}
+        sources: {type: array, items: {type: object}}
+        sha256: {type: string, pattern: '^[a-f0-9]{64}$'}
+        publication: {$ref: '#/components/schemas/Publication'}
+        experimental_publication: {$ref: '#/components/schemas/Publication'}
+    FutureEntities:
+      description: Contratos reservados às etapas 3/4 para sessões compartilhadas e fila. Para perfis locais use Profile. Para o canto solo local use SoloSession e SoloResult.
+      type: object
+      properties:
+        session: {type: object, properties: {id: {type: string}, state: {type: string}, active_track_id: {type: string}}}
+        queue_item: {type: object, properties: {id: {type: string}, session_id: {type: string}, profile_id: {type: string}, track_id: {type: string}, position: {type: integer}, request_id: {type: string}}}

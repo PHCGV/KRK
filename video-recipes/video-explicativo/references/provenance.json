@@ -1,0 +1,16 @@
+{
+  "approved_on": "2026-11-02",
+  "approval": "FICOU PERFEITO! BOA!",
+  "canonical_output": "brag-output-2026-11-02-180545",
+  "canonical_video_sha256": "ea6f8781c647eba42f7eac6a70a3f1a63be09c493d71e3b29c294f067007eec2",
+  "scope": "Approved visual model, English voice B, simultaneous JA/PT captions, clear rhythmic generic music from beat zero, educational calculations.",
+  "portable_changes": [
+    "prepare.py uses the bundled narration instead of an older output directory",
+    "voice profile uses bundled relative references"
+  ],
+  "personal_assets": "Voice B reference, voice samples and approved narration are personal local assets.",
+  "upstream_repositories": [
+    "https://github.com/Barty-Bart/motion-graphics",
+    "https://github.com/latent-spaces/brag"
+  ]
+}

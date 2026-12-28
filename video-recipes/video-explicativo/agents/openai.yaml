@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vídeo explicativo — modelo aprovado"
+  short_description: "Reutilize o estilo visual e a mixagem aprovados"
+  default_prompt: "Use $video-explicativo para criar um vídeo sobre o tema indicado, seguindo a receita aprovada."

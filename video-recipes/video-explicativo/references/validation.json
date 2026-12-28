@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-02",
+  "fresh_copy": "/tmp/video-recipe-check-3z_j3ou0/new-topic",
+  "existing_destination_protected": true,
+  "historical_output_dependencies": false,
+  "generic_music_regenerated": true,
+  "approved_audio_max_sample_error": {
+    "narration": 0.0,
+    "music": 0.0,
+    "mixed": 0.0
+  },
+  "ja_pt_export_matches_approved": true,
+  "caption_invalid_timing_rejected": true,
+  "html_self_contained": true,
+  "render_script_syntax": "passed",
+  "voice_script_cli": "passed; GPU synthesis intentionally not rerun",
+  "full_video_render": "not rerun; original approved MP4 preserved byte-for-byte",
+  "synthetic_example_recreated_byte_for_byte": true,
+  "japanese_new_character_subset": "passed; includes 振動 from bundled full font"
+}

@@ -1,0 +1,11 @@
+import { relay } from './turn.js';
+import assert from 'node:assert/strict';
+import { createHmac, randomBytes } from 'node:crypto';
+const secret = randomBytes(32).toString('hex');
+assert.equal(await relay({}), null);
+await assert.rejects(relay({ TURN_HOST: 'example.test' }));
+const ice = await relay({ TURN_HOST: 'example.test', TURN_SECRET: secret });
+assert.equal(ice.credential, createHmac('sha1', secret).update(ice.username).digest('base64'));
+assert.equal(ice.urls[0], 'turn:example.test:3478?transport=udp');
+assert.ok(!JSON.stringify(ice).includes(secret));
+console.log('TURN credentials OK');

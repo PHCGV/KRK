@@ -1,0 +1,27 @@
+{
+  "schema": "krk.listening-review/v1",
+  "recording": "MIRROR — Ado",
+  "recording_identity_status": "inferred-from-active-preview",
+  "source_sha256": "9b642f2b542f3ecfbde077fb1348bf2259d9116b98049122ab2637ee928e5142",
+  "instrumental_sha256": "df0613886d42b7ff872b7c2811b0f635ea0faf92a8a4091f2f1bda27aee4289f",
+  "reviewer": "project-owner",
+  "date": "2026-09-10",
+  "origin": "Feedback do usuário na conversa, sobre a prévia ativa",
+  "time_base": "recording-start-seconds",
+  "scope": "Avaliação subjetiva de quatro regiões; não equivale à aprovação da faixa inteira.",
+  "comparison_review": {
+    "date": "2026-09-10",
+    "reviewer": "project-owner",
+    "comparison": ".local/listening/mirror-04ea24e9/roformer/comparison.json",
+    "verdict": "no-perceived-improvement",
+    "note": "Usuário não identificou diferença real entre A, B, C ou D; o vazamento continuou nos trechos agudos. Não promover B, C ou D nem considerar o problema resolvido.",
+    "next_experiment": "Investigar separação condicionada por regiões e avaliação de resíduos, mantendo os quatro trechos e a preservação dos backing vocals como critérios."
+  },
+  "regions": [
+    {"start": 11, "end": 14, "intent": "preserve-backing-response", "baseline": "liked", "note": "Respostas do refrão devem continuar no instrumental."},
+    {"start": 46, "end": 50, "intent": "preserve-backing-response", "baseline": "liked", "note": "Respostas do refrão devem continuar no instrumental."},
+    {"start": 27, "end": 31, "intent": "reduce-lead-leakage", "baseline": "needs-improvement", "note": "Voz principal mais aguda ainda audível no instrumental, conforme usuário."},
+    {"start": 63, "end": 66, "intent": "reduce-lead-leakage", "baseline": "needs-improvement", "note": "Voz principal mais aguda ainda audível no instrumental, conforme usuário."}
+  ],
+  "acceptance": "Reduzir o vazamento da voz principal sem apagar as respostas preservadas do refrão. Comparações automáticas de energia não demonstram esse aceite sozinhas."
+}

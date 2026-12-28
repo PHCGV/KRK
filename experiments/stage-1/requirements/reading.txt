@@ -1,0 +1,3 @@
+-r core.txt
+SudachiPy==0.6.10
+SudachiDict-core==20250515

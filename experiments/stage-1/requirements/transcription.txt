@@ -1,0 +1,4 @@
+-r core.txt
+faster-whisper==1.2.0
+# faster-whisper 1.2.0 imports requests but omits it from its package metadata.
+requests==2.34.2
