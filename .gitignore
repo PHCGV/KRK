@@ -1,0 +1,25 @@
+**/__pycache__/
+**/.pytest_cache/
+**/.venv*/
+**/node_modules/
+**/dist/
+**/*.tsbuildinfo
+experiments/stage-1/.bootstrap/
+experiments/stage-1/.python/
+experiments/stage-1/.cache/
+experiments/stage-1/.tools/
+experiments/stage-1/config.runtime.json
+experiments/stage-1/runs/
+experiments/stage-1/models/
+experiments/stage-1/service/build/
+*.sqlite*
+apps/service/build/
+.local/
+.env
+.env.local
+*.pem
+*.key
+
+# Local approved video and personal voice-cloning references.
+/video-recipes/video-explicativo/assets/
+/video-recipes/video-explicativo-backup.tar

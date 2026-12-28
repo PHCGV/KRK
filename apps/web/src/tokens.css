@@ -1,0 +1,7 @@
+:root {
+  --ocean: #173e51; --sea: #477f8a; --coral: #f4ad91; --mist: #f1f5f7;
+  --paper: #ffffff; --ink: #203440; --muted: #71818d; --line: #dfe7ec;
+  --display: 'Trebuchet MS', 'Noto Sans', sans-serif;
+  --body: 'Noto Sans', 'Segoe UI', sans-serif;
+  --utility: 'Noto Sans Mono', Consolas, monospace;
+}

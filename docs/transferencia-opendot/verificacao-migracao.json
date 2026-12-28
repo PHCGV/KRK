@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-05",
+  "timezone": "America/Bahia",
+  "state": "concluído e verificado: transferência operacional de contexto e equipe",
+  "inventory_files_verified": 290,
+  "skill_entrypoints_verified": 38,
+  "hash_mismatches": [],
+  "checks_executed": [
+    "SHA-256 of every inventory entry",
+    "existence of every local skill entrypoint/resource root",
+    "git status and unborn master",
+    "local OpenBot API availability and delivery state",
+    "Seven persistent profiles and committed native memories verified read-only",
+    "Seven role reports confirm permanent preferences",
+    "All seven first-round turns completed",
+    "Coordinator recovery test and specialist checks inspected in written evidence",
+    "AGENTS.md updated with durable OpenBot continuity pointer"
+  ],
+  "not_executed": [
+    "native Windows/8GB/microphone/LAN validation",
+    "complete historical chat export",
+    "independent source rebuild verification",
+    "complete security audit"
+  ],
+  "relay": {
+    "agentId": "agent-34235e3b-10d3-4f6c-be6e-95aebfad35b8",
+    "messageId": "75703312-4f34-4de0-96c8-e9acfe0091fd",
+    "deliveryId": "5c996c51-8a96-4fa5-a522-b7ebc0863096",
+    "status_last_observed": "completed"
+  },
+  "findings": [
+    {
+      "kind": "confirmed_limitation",
+      "finding": "Git repository has no commits; no recovery baseline",
+      "state": "pending; originals preserved"
+    },
+    {
+      "kind": "confirmed_limitation",
+      "finding": "Skills not installed into OpenBot profiles; 38 original entrypoints and resources remain accessible locally",
+      "state": "referenced and verified; depends on original project path"
+    },
+    {
+      "kind": "confirmed_product_gap",
+      "finding": "Reference endpoints and furigana quality gate remain incomplete per specialist code inspection",
+      "state": "pending; assigned to coordinator triage"
+    },
+    {
+      "kind": "confirmed_validation_gap",
+      "finding": "Musical quality, independent references, native platforms/8GB, physical microphone and final installers remain unvalidated",
+      "state": "pending product development"
+    }
+  ],
+  "verified_at": "2026-12-05T20:38:31.977929-03:00",
+  "product_state": "em desenvolvimento; produto final não concluído",
+  "work_mode": "sob demanda; primeira rodada concluída; nenhuma rotina recorrente criada",
+  "skills_installation": "none; available by local reference, with full supporting resources retained",
+  "updated_inventory_entries": [
+    "AGENTS.md"
+  ],
+  "agents": [
+    {
+      "id": "agent-d7df7936-2a36-4665-8fcd-51cf1596b6fa",
+      "name": "KRK · Coordenador",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "reasoningEffort": "medium",
+      "workspace": "/home/city/OpenBot/Agents/agent-d7df7936-2a36-4665-8fcd-51cf1596b6fa",
+      "memory_count": 1,
+      "entrypoint_in_persistent_memory": true,
+      "latest_turn": [
+        [
+          "completed",
+          "2026-12-05T23:29:17.678Z",
+          "2026-12-05T23:29:53.163Z"
+        ]
+      ]
+    },
+    {
+      "id": "agent-74a6e8ed-caea-43a3-b6f8-4df143457083",
+      "name": "KRK · Áudio e melodia",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "reasoningEffort": "medium",
+      "workspace": "/home/city/OpenBot/Agents/agent-74a6e8ed-caea-43a3-b6f8-4df143457083",
+      "memory_count": 1,
+      "entrypoint_in_persistent_memory": true,
+      "latest_turn": [
+        [
+          "completed",
+          "2026-12-05T23:29:01.741Z",
+          "2026-12-05T23:29:15.940Z"
+        ]
+      ]
+    },
+    {
+      "id": "agent-00dd8b03-d68a-471c-a9ec-77db65a85aa2",
+      "name": "KRK · Letras e japonês",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "reasoningEffort": "medium",
+      "workspace": "/home/city/OpenBot/Agents/agent-00dd8b03-d68a-471c-a9ec-77db65a85aa2",
+      "memory_count": 1,
+      "entrypoint_in_persistent_memory": true,
+      "latest_turn": [
+        [
+          "completed",
+          "2026-12-05T23:27:36.675Z",
+          "2026-12-05T23:28:17.505Z"
+        ]
+      ]
+    },
+    {
+      "id": "agent-3a0add0a-b293-457c-b0da-053b76875c8f",
+      "name": "KRK · Serviço e persistência",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "reasoningEffort": "medium",
+      "workspace": "/home/city/OpenBot/Agents/agent-3a0add0a-b293-457c-b0da-053b76875c8f",
+      "memory_count": 1,
+      "entrypoint_in_persistent_memory": true,
+      "latest_turn": [
+        [
+          "completed",
+          "2026-12-05T23:29:01.670Z",
+          "2026-12-05T23:29:19.233Z"
+        ]
+      ]
+    },
+    {
+      "id": "agent-0162f4ce-1556-425d-bbe3-7b74edf22a35",
+      "name": "KRK · Interface e canto",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "reasoningEffort": "medium",
+      "workspace": "/home/city/OpenBot/Agents/agent-0162f4ce-1556-425d-bbe3-7b74edf22a35",
+      "memory_count": 1,
+      "entrypoint_in_persistent_memory": true,
+      "latest_turn": [
+        [
+          "completed",
+          "2026-12-05T23:29:01.710Z",
+          "2026-12-05T23:29:24.939Z"
+        ]
+      ]
+    },
+    {
+      "id": "agent-9bb2e0c2-e949-4ea6-b1cb-f08debdebd77",
+      "name": "KRK · Qualidade e distribuição",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "reasoningEffort": "medium",
+      "workspace": "/home/city/OpenBot/Agents/agent-9bb2e0c2-e949-4ea6-b1cb-f08debdebd77",
+      "memory_count": 1,
+      "entrypoint_in_persistent_memory": true,
+      "latest_turn": [
+        [
+          "completed",
+          "2026-12-05T23:29:41.252Z",
+          "2026-12-05T23:30:02.256Z"
+        ]
+      ]
+    },
+    {
+      "id": "agent-52ba62fc-90c4-4610-9aa5-5f5c6be2e8a5",
+      "name": "KRK · Documentação e mídia",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "reasoningEffort": "medium",
+      "workspace": "/home/city/OpenBot/Agents/agent-52ba62fc-90c4-4610-9aa5-5f5c6be2e8a5",
+      "memory_count": 1,
+      "entrypoint_in_persistent_memory": true,
+      "latest_turn": [
+        [
+          "completed",
+          "2026-12-05T23:29:01.721Z",
+          "2026-12-05T23:29:22.754Z"
+        ]
+      ]
+    }
+  ],
+  "context_confirmations": {
+    "coordenador": {
+      "path": "docs/transferencia-opendot/repasses/coordenador.md",
+      "permanent_preferences_confirmed": true,
+      "sha256": "385e0a69db8b30eb3291ab06cba2e0e296500987441d371acac8dd74cb673a92"
+    },
+    "audio": {
+      "path": "docs/transferencia-opendot/repasses/audio.md",
+      "permanent_preferences_confirmed": true,
+      "sha256": "2cdf326a93e16c985a5dfd201204669c595a35f20ad229e222ef94139ecee5e0"
+    },
+    "letras": {
+      "path": "docs/transferencia-opendot/repasses/letras.md",
+      "permanent_preferences_confirmed": true,
+      "sha256": "dd9dca919bdf1a7a4f58a54dd53e1f741cc9f114ce7b589eeb384d2a60d15672"
+    },
+    "servico": {
+      "path": "docs/transferencia-opendot/repasses/servico.md",
+      "permanent_preferences_confirmed": true,
+      "sha256": "d6a49979046b27e5f33f37f7468e30797bafec17163adc29934fccd083b40a4a"
+    },
+    "interface": {
+      "path": "docs/transferencia-opendot/repasses/interface.md",
+      "permanent_preferences_confirmed": true,
+      "sha256": "326088aa85fdad488ee211bbc30d1410c8b2aae7652a1c9be5e4506b0c1a9a72"
+    },
+    "qualidade": {
+      "path": "docs/transferencia-opendot/repasses/qualidade.md",
+      "permanent_preferences_confirmed": true,
+      "sha256": "02b2cfc39d2b312a5aa20265002a2034f7ea999be113a4d8f57fbd3bd52c419b"
+    },
+    "documentacao": {
+      "path": "docs/transferencia-opendot/repasses/documentacao.md",
+      "permanent_preferences_confirmed": true,
+      "sha256": "4d769d4e196acca54e49f2053d28ee07bb51d34ca4b45577ec664e51ac365dc2"
+    }
+  },
+  "receipt": {
+    "path": "docs/transferencia-opendot/RECIBO.md",
+    "sha256": "2490118018c97170cf74699ba73cf1cf4e7071cfe77d5937769781f729b82f07"
+  },
+  "no_independent_complete_backup_created": true,
+  "eggbot_delivery": {
+    "id": "9ff00b16-ef9b-4480-84b0-90ce7f672e25",
+    "state": "completed"
+  }
+}
